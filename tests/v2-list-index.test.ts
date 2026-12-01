@@ -65,15 +65,16 @@ test('the list index answers every closed filter, sort and page exactly as the l
   const db = await catalog();
   const { db: derived } = derivedDb(db);
   let compared = 0;
-  for (const filters of FILTERS) for (const sort of [undefined, 'newest', 'price_asc', 'price_desc', 'unit_price_asc'] as const) for (const [page, perPage] of [[1, 24], [1, 3], [2, 3], [3, 3], [9, 3], [undefined, undefined]]) {
+  for (const filters of FILTERS) for (const sort of [undefined, 'balanced', 'newest', 'price_asc', 'price_desc', 'unit_price_asc'] as const) for (const [page, perPage] of [[1, 24], [1, 3], [2, 3], [3, 3], [9, 3], [undefined, undefined]]) {
     const query = { ...filters, sort, page, perPage };
     assert.deepEqual(await listCatalog(derived, query), await listCatalog(db, query), JSON.stringify(query));
     compared++;
   }
   assert.ok(compared > 600);
-  // The fixture exercises what matters: arrivals ahead in the newest order, MANUAL facts deciding alone, unpriced coffees last.
+  // The fixture exercises what matters: balanced interleaves roasters (one per roaster per round), newest puts arrivals ahead, MANUAL facts decide alone, unpriced coffees last.
   const ids = async (filters: CatalogFilters) => (await listCatalog(db, filters)).coffees.map(c => c.sourceProductId);
-  assert.deepEqual((await ids({})).slice(0, 2), ['g', 'f']);
+  assert.deepEqual((await listCatalog(db, {})).coffees.slice(0, 2).map(c => c.roaster.slug), ['alpha', 'beta'], 'default balanced sort gives each roaster one slot before repeating');
+  assert.deepEqual((await ids({ sort: 'newest' })).slice(0, 2), ['g', 'f']);
   assert.deepEqual(await ids({ origin: ['Kenya'] }), ['f', 'c']);
   assert.ok(!(await ids({ origin: ['Ethiopia'] })).includes('c'));
   assert.equal((await ids({ sort: 'price_asc' })).at(-1), 'd');

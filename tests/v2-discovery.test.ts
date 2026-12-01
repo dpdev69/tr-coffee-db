@@ -44,7 +44,7 @@ test('catalog accepts legacy redirect query arrays and safely bounds invalid num
   assert.deepEqual(value.roaster, ['one', 'two']); assert.deepEqual(value.taste, ['Fruity', 'Floral']);
   assert.deepEqual(value.roast, ['light']); assert.deepEqual(value.brewMethod, ['v60']);
   assert.equal(value.priceMin, undefined); assert.equal(value.priceMax, undefined);
-  assert.equal(value.page, 1); assert.equal(value.sort, 'newest');
+  assert.equal(value.page, 1); assert.equal(value.sort, 'balanced');
 });
 
 test('advanced query contract preserves source altitude text and ignores retired archive filters',()=>{

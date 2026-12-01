@@ -55,14 +55,17 @@ export async function listCatalog(
     price_desc: `${PREFERRED_PRICE} DESC NULLS LAST,c.id`,
     unit_price_asc: `${UNIT_PRICE} ASC NULLS LAST,c.id`,
   };
+  const requestedSort = filters.sort ?? 'balanced';
+  const balanced = requestedSort === 'balanced' || !(requestedSort in sorts);
   // One pass: the total rides on each row (the ORDER BY already visits every match), instead of a second scan to count.
-  const order = sorts[filters.sort ?? 'newest'] ?? sorts.newest;
-  // Arrival times only matter to the newest sort (about 3,000 rows); price sorts skip them.
+  // Balanced interleaves roasters round-robin (1 coffee per roaster per round, newest first within each roaster).
+  const querySql = balanced
+    ? `WITH ranked AS (SELECT ${COFFEE_COLUMNS},a.arrived_at AS _arrived_at,ROW_NUMBER() OVER (PARTITION BY c.roaster_id ORDER BY a.arrived_at DESC NULLS LAST,c.first_seen_at DESC,c.id) AS _roaster_rank,count(*) OVER() AS total_count ${from} ${ARRIVALS_JOIN} WHERE ${where}) SELECT * FROM ranked ORDER BY _roaster_rank ASC,_arrived_at DESC NULLS LAST,first_seen_at DESC,id ASC LIMIT ? OFFSET ?`
+    : `SELECT ${COFFEE_COLUMNS},count(*) OVER() AS total_count ${from} ${requestedSort === 'newest' ? ARRIVALS_JOIN : ''} WHERE ${where} ORDER BY ${sorts[requestedSort]} LIMIT ? OFFSET ?`;
+  // Arrival times only matter to balanced/newest sorts (about 3,000 rows); price sorts skip them.
   const rows = (
     await db
-      .prepare(
-        `SELECT ${COFFEE_COLUMNS},count(*) OVER() AS total_count ${from} ${order === sorts.newest ? ARRIVALS_JOIN : ''} WHERE ${where} ORDER BY ${order} LIMIT ? OFFSET ?`,
-      )
+      .prepare(querySql)
       .bind(...values, perPage, (page - 1) * perPage)
       .all<CoffeeRow & { total_count: number }>()
   ).results;
@@ -80,7 +83,7 @@ export async function listCatalog(
   return { coffees: await hydrate(db, rows, now), total, page, perPage, totalPages: Math.ceil(total / perPage) };
 }
 
-/** The unfiltered newest listing is kept as a last-good copy, one entry per page (src/lib/v2-runtime.ts, catalogLastGood);
+/** The unfiltered balanced listing is kept as a last-good copy, one entry per page (src/lib/v2-runtime.ts, catalogLastGood);
  * any filter, search or other sort has none. The name is that entry's, or null. */
 export function lastGoodListingName(filters: CatalogFilters): string | null {
   const lists = [filters.origin, filters.process, filters.taste, filters.roaster, filters.roast, filters.brewMethod];
@@ -92,12 +95,12 @@ export function lastGoodListingName(filters: CatalogFilters): string | null {
     filters.priceMax !== undefined ||
     filters.traceability ||
     filters.event ||
-    (filters.sort && filters.sort !== 'newest')
+    (filters.sort && filters.sort !== 'balanced')
   )
     return null;
   const page = Number.isFinite(filters.page) ? Math.max(1, Math.floor(filters.page!)) : 1;
   const perPage = Number.isFinite(filters.perPage) ? Math.min(100, Math.max(1, Math.floor(filters.perPage!))) : 24;
-  return `listing:newest:${perPage}:${page}`;
+  return `listing:balanced:${perPage}:${page}`;
 }
 
 export async function countCatalog(db: CatalogDatabase, filters: CatalogFilters): Promise<number> {

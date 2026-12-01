@@ -146,10 +146,19 @@ test('the site route needs the relay token, sends GETs bare and only the purge a
 
 test('a source awaiting qualification never succeeds by design, so it does not turn the nightly run red',async()=>{
   const db=new TestCatalogDatabase();
-  for(const config of ALL_ROASTER_CONFIGS.filter(config=>['petra','vitus'].includes(config.slug)))await registerRoaster(db,{id:config.slug,slug:config.slug,name:config.name,websiteUrl:config.websiteUrl,adapter:config.platform});
+  for(const config of ALL_ROASTER_CONFIGS.filter(config=>['petra','cho-coffee'].includes(config.slug)))await registerRoaster(db,{id:config.slug,slug:config.slug,name:config.name,websiteUrl:config.websiteUrl,adapter:config.platform});
   db.sqlite.exec(`UPDATE roasters SET last_success_at='2026-01-05T00:00:00.000Z' WHERE slug='petra'`);
   assert.deepEqual(await attentionNeeded(db,[{status:'success'},{status:'partial'}].concat(Array(8).fill({status:'success'})),'2026-01-06T00:00:00.000Z'),[]);
   db.sqlite.close();
+});
+
+test('the relay passes through WooCommerce x-wp-totalpages pagination headers',async()=>{
+  const hosts=new Set(['coffeerem.com']);
+  const upstream:typeof fetch=async()=>new Response('[]',{status:200,headers:{'content-type':'application/json','x-wp-totalpages':'3','set-cookie':'secret=1'}});
+  const res=await relayRequest(new Request(`https://relay.test/relay?url=${encodeURIComponent('https://coffeerem.com/wp-json/wc/store/v1/products')}`,{headers:{Authorization:'Bearer secret'}}),'secret',hosts,{},upstream);
+  assert.equal(res.status,200);
+  assert.equal(res.headers.get('x-wp-totalpages'),'3');
+  assert.equal(res.headers.get('set-cookie'),null);
 });
 
 test('the relay refuses non-default ports and credentials in the target, and only talks to an https relay',async()=>{

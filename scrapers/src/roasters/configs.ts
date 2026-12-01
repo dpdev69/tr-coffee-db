@@ -180,6 +180,8 @@ export const daphne: RoasterConfig = {
   platform: 'woocommerce',
   city: 'Ankara',
   priceFormat: 'tl', // 355 = 355 TL
+  // per_page=100 regularly approaches the 20 s timeout from remote runners; per_page=25 responds in <1 s.
+  pageSize: 25,
 };
 
 export const oldJava: RoasterConfig = {
@@ -247,8 +249,7 @@ export const lotCoffee: RoasterConfig = {
 
 export const sezy: RoasterConfig = {
   slug: 'sezy',
-  // Refuses GitHub's network and the relay (HTTP 403 nightly since 2026-10-04); off until the roaster allows the crawler (owner, 2026-10-17).
-  active: false,
+  // Retested 2026-12-02: WooCommerce Store API responds HTTP 200; kept on relay for GitHub Actions.
   runsFrom: 'relay',
   name: 'Sezy Coffee',
   websiteUrl: 'https://sezycoffee.com',
@@ -256,6 +257,48 @@ export const sezy: RoasterConfig = {
   platform: 'woocommerce',
   city: 'Ankara',
   priceFormat: 'kurus', // 39000 = 390 TL
+};
+
+export const cleanCup: RoasterConfig = {
+  slug: 'clean-cup',
+  name: 'Clean Cup Coffee',
+  websiteUrl: 'https://cleancup.coffee',
+  shopUrl: 'https://cleancup.coffee',
+  platform: 'woocommerce',
+  city: 'İstanbul',
+  priceFormat: 'kurus', // 76000 = 760 TL
+  categoryId: 20, // "Kahve" category
+};
+
+export const famCoffee: RoasterConfig = {
+  slug: 'fam-coffee',
+  name: 'Fam Coffee',
+  websiteUrl: 'https://fam.coffee',
+  shopUrl: 'https://fam.coffee',
+  platform: 'woocommerce',
+  city: 'İstanbul',
+  priceFormat: 'kurus', // 70000 = 700 TL
+  categoryId: 153, // "Kahve" category
+};
+
+export const ultraCoffee: RoasterConfig = {
+  slug: 'ultra-coffee',
+  name: 'Ultra Coffee',
+  websiteUrl: 'https://ultracoffeespecialty.com',
+  shopUrl: 'https://ultracoffeespecialty.com',
+  platform: 'shopify',
+  city: 'Kocaeli',
+  priceFormat: 'tl',
+};
+
+export const zumrutKaraca: RoasterConfig = {
+  slug: 'zumrut-karaca',
+  name: 'Zümrüt Karaca',
+  websiteUrl: 'https://www.zumrutkaraca.com',
+  shopUrl: 'https://www.zumrutkaraca.com',
+  platform: 'shopify',
+  city: 'Ankara',
+  priceFormat: 'tl',
 };
 
 export const molecule: RoasterConfig = {
@@ -489,6 +532,9 @@ export const kronotrop: RoasterConfig = {
   name: 'Kronotrop',
   websiteUrl: 'https://kronotrop.com.tr',
   shopUrl: 'https://kronotrop.com.tr/alisveris/kategori/kahveler',
+  // Non-TR IPs (e.g. GitHub Actions runners) are redirected between kronotrop.com.tr and www.kronotrop.com.
+  trustedProductHosts: ['kronotrop.com', 'www.kronotrop.com'],
+  trustedImageHosts: ['kronotrop.com', 'www.kronotrop.com'],
   platform: 'custom',
   city: 'İstanbul',
   priceFormat: 'tl',
@@ -537,13 +583,13 @@ export const kafeinKultur: RoasterConfig = {
 
 export const coffeerem: RoasterConfig = {
   slug: 'coffeerem',
-  // Refuses GitHub's network and the relay (HTTP 403 nightly since 2026-10-04); off until the roaster allows the crawler (owner, 2026-10-17).
-  active: false,
+  // Retested 2026-12-02: WooCommerce Store API category 15 ("Kahveler", 48 items; skips 178 archived items in kahve-arsivi) responds HTTP 200.
   runsFrom: 'relay',
   name: 'Coffeerem Roastery',
   websiteUrl: 'https://coffeerem.com',
   shopUrl: 'https://coffeerem.com/magaza/',
   platform: 'woocommerce',
+  categoryId: 15,
   city: 'İzmir',
   priceFormat: 'tl',
   derivePackageFromProductPage: true,
@@ -580,9 +626,7 @@ export const coffeeDepartment: RoasterConfig = {
 
 export const milestones: RoasterConfig = {
   slug: 'milestones',
-  // Refuses GitHub's network (HTTPS timeouts and resets) and the relay (HTTP 403) since 2026-10-27; off until the
-  // roaster allows the crawler (2026-10-29).
-  active: false,
+  // Retested 2026-12-02: responds HTTP 200; kept on relay for GitHub Actions.
   runsFrom: 'relay',
   name: 'Milestones Coffee',
   websiteUrl: 'https://milestonescoffee.com',
@@ -643,6 +687,8 @@ export const ALL_ROASTER_CONFIGS: RoasterConfig[] = [
   kimma,
   cupOfJoy,
   coffeeSapiens,
+  ultraCoffee,
+  zumrutKaraca,
   // WooCommerce
   baristocrat,
   coffeeFriendzone,
@@ -653,6 +699,8 @@ export const ALL_ROASTER_CONFIGS: RoasterConfig[] = [
   parsa,
   poka,
   sezy,
+  cleanCup,
+  famCoffee,
   molecule,
   williams,
   lotCoffee,

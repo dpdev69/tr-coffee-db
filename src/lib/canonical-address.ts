@@ -9,7 +9,7 @@ import { parseMatchLimit, parseQuizAnswers, quizQuery } from './quiz-filters';
  * here before the app runs, and the site's own links, forms and fetches build these strings directly.
  *
  * The canonical query is what the page itself reads, written once: unknown keys, empty values, repeated single values,
- * defaults (sort=newest, page=1, the feed's own event) and options outside a closed list are dropped; free text is
+ * defaults (sort=balanced, page=1, the feed's own event) and options outside a closed list are dropped; free text is
  * trimmed and capped; multi-value filters are deduplicated, in option order (or sorted when the list is open), at most
  * MAX_VALUES. Keys come in the order of the filter form, page last.
  */
@@ -50,7 +50,7 @@ function listingQuery(path: string, params: Params): string {
   for (const key of ['farm', 'producer', 'variety']) add(key, exactText(first(params, key)));
   add('altitude', normalizeSearchTerm(first(params, 'altitude')));
   const sort = first(params, 'sort');
-  if (sort === 'price_asc' || sort === 'price_desc') add('sort', sort);
+  if (sort === 'newest' || sort === 'price_asc' || sort === 'price_desc') add('sort', sort);
   const page = Math.min(MAX_PAGE, getPageParamValue(params.getAll('page')));
   if (page > 1) add('page', String(page));
   return out.toString();

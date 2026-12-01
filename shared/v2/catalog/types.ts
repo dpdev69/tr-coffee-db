@@ -54,7 +54,7 @@ export interface CatalogFilters {
   traceability?: 'available' | 'missing';
   event?: CoffeeEvent['type'];
   since?: string;
-  sort?: 'newest' | 'price_asc' | 'price_desc' | 'unit_price_asc';
+  sort?: 'balanced' | 'newest' | 'price_asc' | 'price_desc' | 'unit_price_asc';
   page?: number;
   perPage?: number;
 }

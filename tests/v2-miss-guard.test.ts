@@ -15,7 +15,8 @@ const request = (address: string, headers: Record<string, string> = {}) => new R
 
 test('every spelling of a catalog listing has one canonical query', () => {
   // Unknown and tracking keys, empty values (every form submission), defaults and repeats go; the form's key order stays.
-  assert.equal(canonical('/kahveler?utm_source=x&fbclid=y&search=&taste=Floral&origin=&roaster=&priceMin=&priceMax=&taste=Fruity&farm=&sort=newest&page=1&x=1'), 'taste=Fruity&taste=Floral');
+  assert.equal(canonical('/kahveler?utm_source=x&fbclid=y&search=&taste=Floral&origin=&roaster=&priceMin=&priceMax=&taste=Fruity&farm=&sort=balanced&page=1&x=1'), 'taste=Fruity&taste=Floral');
+  assert.equal(canonical('/kahveler?sort=newest'), 'sort=newest');
   assert.equal(canonical('/kahveler?sort=price_asc&search=%20%20Kenya,%20%20V60%20&page=3'), 'search=Kenya+V60&sort=price_asc&page=3');
   // Values that read as the same filter are one address.
   assert.equal(canonical('/kahveler?origin=Etiyopya&origin=Ethiopia&origin=Ethiopia'), canonical('/kahveler?origin=Ethiopia'));

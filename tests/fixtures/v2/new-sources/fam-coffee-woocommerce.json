@@ -1,0 +1,1001 @@
+{
+  "products": [
+    {
+      "id": 6153,
+      "name": "Siberia &#8211; Pacamara &#8211; Espresso",
+      "slug": "siberia-pacamara-2",
+      "parent": 0,
+      "type": "variable",
+      "variation": "",
+      "permalink": "https://fam.coffee/product/siberia-pacamara-2/",
+      "sku": "siberia-pacamara-espresso",
+      "short_description": "<p><strong>Tadım Notları: </strong>Kayısı ve şeftaliyle birlikte, sarı çiçekler, kuru üzüm ve kırmızı erik, frambuaz reçeli gibi</p>\n<p><strong>Üretici: </strong>Sicafe Coffee &#8211; Rafael Silva<br />\n<strong>Varyete:</strong> Pacamara<br />\n<strong>İşlem:</strong> Washed<br />\n<strong>Rakım:</strong> 1550 metre<br />\n<strong>Çiftlik /İstasyon:</strong> Siberia<br />\n<strong>Bölge / Altbölge:</strong> Ahuachapán<br />\n<strong>Hasat: </strong>2026</p>",
+      "description": "<p>Direct Trade Bebeğim!</p>\n<p>Sunmaktan çok büyük gurur duyduğumuz, El Salvador&#8217;dan gelen bir kahve! Direkt çiftçiden aldığımız bu kahve bizi çokça heyecanlandırıyor. Oldukça kompleks olan bu kahve, her demlediğinizde size bambaşka şeyler sunacak! Cup of Excellence kazanını olan bu çiftliğe, 2019 yılında yaptığımız seyahat bizi çok etkilemiş ve ilişkimizin başlangıcı olmuştu.</p>\n<p>Pacamara, yaklaşık 70 yıl önce, El Salvador&#8217;da, pacas ve maragogipe varyetelerinden üretilmiştir. Yıkanmış işlem gören bu kahve, oldukça meyvemsi bir lezzet sunuyor.</p>\n<p>&nbsp;</p>\n<p><strong>Tadım Notları: </strong>Kayısı ve şeftaliyle birlikte, sarı çiçekler, kuru üzüm ve kırmızı erik, frambuaz reçeli gibi</p>\n<p><strong>Üretici: </strong>Sicafe Coffee &#8211; Rafael Silva<br />\n<strong>Varyete:</strong> Pacamara<br />\n<strong>İşlem:</strong> Washed<br />\n<strong>Rakım:</strong> 1550 metre<br />\n<strong>Çiftlik /İstasyon:</strong> Siberia<br />\n<strong>Bölge / Altbölge:</strong> Ahuachapán<br />\n<strong>Hasat: </strong>2026</p>\n<p>&nbsp;</p>",
+      "on_sale": true,
+      "prices": {
+        "price": "70000",
+        "regular_price": "70000",
+        "sale_price": "70000",
+        "price_range": {
+          "min_amount": "70000",
+          "max_amount": "252000"
+        },
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "₺",
+        "currency_suffix": ""
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\">&#8378;</span>700,00</span> &ndash; <span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\">&#8378;</span>2.520,00</span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 5699,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-scaled.jpeg 1920w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-225x300.jpeg 225w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-768x1024.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-1152x1536.jpeg 1152w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-1536x2048.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-600x800.jpeg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3050",
+          "alt": ""
+        },
+        {
+          "id": 2127,
+          "src": "https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-scaled.jpg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-300x300.jpg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-scaled.jpg 1920w, https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-225x300.jpg 225w, https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-768x1024.jpg 768w, https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-1152x1536.jpg 1152w, https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-1536x2048.jpg 1536w, https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-600x800.jpg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3032",
+          "alt": ""
+        },
+        {
+          "id": 5706,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-scaled.jpeg 1920w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-225x300.jpeg 225w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-768x1024.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-1152x1536.jpeg 1152w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-1536x2048.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-600x800.jpeg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3016",
+          "alt": ""
+        },
+        {
+          "id": 5696,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-scaled.jpeg 2560w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-300x225.jpeg 300w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-1024x768.jpeg 1024w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-768x576.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-1536x1152.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-2048x1536.jpeg 2048w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-600x450.jpeg 600w",
+          "sizes": "(max-width: 2560px) 100vw, 2560px",
+          "name": "IMG_3066",
+          "alt": ""
+        },
+        {
+          "id": 5704,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-scaled.jpeg 1920w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-225x300.jpeg 225w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-768x1024.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-1152x1536.jpeg 1152w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-1536x2048.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-600x800.jpeg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3021",
+          "alt": ""
+        },
+        {
+          "id": 5695,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-scaled.jpeg 2560w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-300x225.jpeg 300w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-1024x768.jpeg 1024w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-768x576.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-1536x1152.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-2048x1536.jpeg 2048w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-600x450.jpeg 600w",
+          "sizes": "(max-width: 2560px) 100vw, 2560px",
+          "name": "IMG_3065",
+          "alt": ""
+        },
+        {
+          "id": 5692,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-scaled.jpeg 2560w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-300x225.jpeg 300w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-1024x768.jpeg 1024w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-768x576.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-1536x1152.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-2048x1536.jpeg 2048w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-600x450.jpeg 600w",
+          "sizes": "(max-width: 2560px) 100vw, 2560px",
+          "name": "IMG_3004 2",
+          "alt": ""
+        }
+      ],
+      "categories": [
+        {
+          "id": 188,
+          "name": "Espresso",
+          "slug": "espresso",
+          "link": "https://fam.coffee/product-category/kahve/espresso/"
+        },
+        {
+          "id": 153,
+          "name": "Kahve",
+          "slug": "kahve",
+          "link": "https://fam.coffee/product-category/kahve/"
+        }
+      ],
+      "tags": [
+        {
+          "id": 266,
+          "name": "anaerobic",
+          "slug": "anaerobic",
+          "link": "https://fam.coffee/product-tag/anaerobic/"
+        },
+        {
+          "id": 256,
+          "name": "bourbon",
+          "slug": "bourbon",
+          "link": "https://fam.coffee/product-tag/bourbon/"
+        },
+        {
+          "id": 254,
+          "name": "burundi",
+          "slug": "burundi",
+          "link": "https://fam.coffee/product-tag/burundi/"
+        },
+        {
+          "id": 362,
+          "name": "direct trade",
+          "slug": "direct-trade",
+          "link": "https://fam.coffee/product-tag/direct-trade/"
+        },
+        {
+          "id": 267,
+          "name": "el salvador",
+          "slug": "el-salvador",
+          "link": "https://fam.coffee/product-tag/el-salvador/"
+        },
+        {
+          "id": 209,
+          "name": "espresso",
+          "slug": "espresso",
+          "link": "https://fam.coffee/product-tag/espresso/"
+        },
+        {
+          "id": 210,
+          "name": "etiyopya",
+          "slug": "etiyopya",
+          "link": "https://fam.coffee/product-tag/etiyopya/"
+        },
+        {
+          "id": 78,
+          "name": "filtre",
+          "slug": "filtre",
+          "link": "https://fam.coffee/product-tag/filtre/"
+        },
+        {
+          "id": 260,
+          "name": "filtre kahve",
+          "slug": "filtre-kahve",
+          "link": "https://fam.coffee/product-tag/filtre-kahve/"
+        },
+        {
+          "id": 246,
+          "name": "gigesa",
+          "slug": "gigesa",
+          "link": "https://fam.coffee/product-tag/gigesa/"
+        },
+        {
+          "id": 245,
+          "name": "guji",
+          "slug": "guji",
+          "link": "https://fam.coffee/product-tag/guji/"
+        },
+        {
+          "id": 247,
+          "name": "heirloom",
+          "slug": "heirloom",
+          "link": "https://fam.coffee/product-tag/heirloom/"
+        },
+        {
+          "id": 74,
+          "name": "kahve",
+          "slug": "kahve",
+          "link": "https://fam.coffee/product-tag/kahve/"
+        },
+        {
+          "id": 259,
+          "name": "karamel",
+          "slug": "karamel",
+          "link": "https://fam.coffee/product-tag/karamel/"
+        },
+        {
+          "id": 255,
+          "name": "kayanza",
+          "slug": "kayanza",
+          "link": "https://fam.coffee/product-tag/kayanza/"
+        },
+        {
+          "id": 264,
+          "name": "la fany",
+          "slug": "la-fany",
+          "link": "https://fam.coffee/product-tag/la-fany/"
+        },
+        {
+          "id": 257,
+          "name": "meyve suyu",
+          "slug": "meyve-suyu",
+          "link": "https://fam.coffee/product-tag/meyve-suyu/"
+        },
+        {
+          "id": 249,
+          "name": "natural",
+          "slug": "natural",
+          "link": "https://fam.coffee/product-tag/natural/"
+        },
+        {
+          "id": 248,
+          "name": "nitelikli kahve",
+          "slug": "nitelikli-kahve",
+          "link": "https://fam.coffee/product-tag/nitelikli-kahve/"
+        },
+        {
+          "id": 265,
+          "name": "pacamara",
+          "slug": "pacamara",
+          "link": "https://fam.coffee/product-tag/pacamara/"
+        },
+        {
+          "id": 361,
+          "name": "pacas",
+          "slug": "pacas",
+          "link": "https://fam.coffee/product-tag/pacas/"
+        },
+        {
+          "id": 268,
+          "name": "red bourbon",
+          "slug": "red-bourbon",
+          "link": "https://fam.coffee/product-tag/red-bourbon/"
+        },
+        {
+          "id": 294,
+          "name": "siberia",
+          "slug": "siberia",
+          "link": "https://fam.coffee/product-tag/siberia/"
+        },
+        {
+          "id": 206,
+          "name": "specialty coffee",
+          "slug": "specialty-coffee",
+          "link": "https://fam.coffee/product-tag/specialty-coffee/"
+        },
+        {
+          "id": 258,
+          "name": "vişne",
+          "slug": "visne",
+          "link": "https://fam.coffee/product-tag/visne/"
+        },
+        {
+          "id": 368,
+          "name": "wawshed",
+          "slug": "wawshed",
+          "link": "https://fam.coffee/product-tag/wawshed/"
+        },
+        {
+          "id": 252,
+          "name": "yıkanmış",
+          "slug": "yikanmis",
+          "link": "https://fam.coffee/product-tag/yikanmis/"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Öğütme",
+          "taxonomy": null,
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 0,
+              "name": "Çekirdek",
+              "slug": "Çekirdek"
+            },
+            {
+              "id": 0,
+              "name": "Espresso",
+              "slug": "Espresso"
+            },
+            {
+              "id": 0,
+              "name": "Mokapot",
+              "slug": "Mokapot"
+            },
+            {
+              "id": 0,
+              "name": "Türk Kahvesi",
+              "slug": "Türk Kahvesi"
+            }
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Gramaj",
+          "taxonomy": null,
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 0,
+              "name": "250 GR",
+              "slug": "250 GR"
+            },
+            {
+              "id": 0,
+              "name": "1 KG",
+              "slug": "1 KG"
+            }
+          ]
+        }
+      ],
+      "variations": [
+        {
+          "id": 6154,
+          "attributes": [
+            {
+              "name": "Öğütme",
+              "value": null
+            },
+            {
+              "name": "Gramaj",
+              "value": "250 GR"
+            }
+          ]
+        },
+        {
+          "id": 6155,
+          "attributes": [
+            {
+              "name": "Öğütme",
+              "value": null
+            },
+            {
+              "name": "Gramaj",
+              "value": "1 KG"
+            }
+          ]
+        }
+      ],
+      "has_options": true,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "sold_individually": false,
+      "add_to_cart": {
+        "text": "Seçenekler",
+        "description": "&ldquo;Siberia &#8211; Pacamara &#8211; Espresso&rdquo; için seçenekleri seçin",
+        "url": "https://fam.coffee/product/siberia-pacamara-2/",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "extensions": {}
+    },
+    {
+      "id": 6139,
+      "name": "El Angel &#8211; SL28",
+      "slug": "el-angel-sl28",
+      "parent": 0,
+      "type": "variable",
+      "variation": "",
+      "permalink": "https://fam.coffee/product/el-angel-sl28/",
+      "sku": "el-angel",
+      "short_description": "<p><strong>Tadım Notları: </strong>Oldukça floral, siyah çay ve vanilya ile birlikte esmer şeker ve şeker kamışı tatlılığı ön planda, bal da bu tatlılığa eşlik ediyor. Bununla birlikte yeşil elma gibi malik asit karakteri de bu kahvede hissediliyor</p>\n<p><strong>Üretici: </strong>Sicafe Coffee &#8211; Rafael Silva<br />\n<strong>Varyete:</strong> SL28<br />\n<strong>İşlem:</strong>  Washed<br />\n<strong>Rakım:</strong> 1650 metre<br />\n<strong>Çiftlik /İstasyon:</strong> El Angel<br />\n<strong>Bölge / Altbölge:</strong> Santa Ana<br />\n<strong>Hasat: </strong>2026</p>",
+      "description": "<p>Direct Trade Bebeğim!</p>\n<p>Sunmaktan çok büyük gurur duyduğumuz, El Salvador&#8217;dan gelen bir kahve! Direkt çiftçiden aldığımız bu kahve bizi çokça heyecanlandırıyor. Oldukça kompleks olan bu kahve, her demlediğinizde size bambaşka şeyler sunacak! Cup of Excellence kazanını olan bu çiftliğe, 2019 yılında yaptığımız seyahat bizi çok etkilemiş ve ilişkimizin başlangıcı olmuştu.</p>\n<p>El Angel çiftliğinden ilk defa sizlere bir ürün sunuyoruz! Bu çiftlik, dünya çapında oldukça ünlü olmasına rağmen, önceki yıllarda ne yazık ki bu çiftlikten bir lot alamamıştık çünkü talep oldukça fazla! Ancak bu yıl, ilk kahvemizi alabildik ve çok mutluyuz. Hem de ne biçim bir kahve!</p>\n<p>SL28 cinsi bir çekirdek, tertemiz bir yıkama işleminden geçiyor ve çiftlik, El Salvador, mikro iklim, varyetenin tadı ne varsa hepsini alıyorsunuz. Bugünlerde her şeyin infüze veya co-fermente olduğunu düşünürsek, aslında oldukça cesur ve &#8216;klasik&#8217; bir kahve diyebiliriz.</p>\n<p>SL28, aslında Kenya&#8217;da üretilen bir cins ancak o kadar beğeniliyor ki farklı ülkeler de bu tohumu alıp yetiştiriyor.</p>\n<p>El Angel çiftliği, Santa Ana&#8217;da yer alır ve Red Bourbon, Orange Bourbon, Pacamara, Anacafe 14, SL-28, and Geisha ağaçlarına sahiptir. 1500 ile 1650 metre aralığında yer alan çiftlik, 2022 yılında büyük bir dönüşüm yaşamış ve Rafael Silva önderliğinde başkalaşım geçirmiştir. Gerçek anlamda bir volkan üzerinde yer alan çiftlikte, iklim, diğer bölgelere göre farklı, daha sıcak ve daha kurudur. Bununla birlikte volkanik toprağın zenginliği, bambaşka bir tat profili çıkartmaktadır.</p>\n<p><strong>Tadım Notları: </strong>Oldukça floral, siyah çay ve vanilya ile birlikte esmer şeker ve şeker kamışı tatlılığı ön planda, bal da bu tatlılığa eşlik ediyor. Bununla birlikte yeşil elma gibi malik asit karakteri de bu kahvede hissediliyor</p>\n<p><strong>Üretici: </strong>Sicafe Coffee &#8211; Rafael Silva<br />\n<strong>Varyete:</strong> SL28<br />\n<strong>İşlem:</strong>  Washed<br />\n<strong>Rakım:</strong> 1650 metre<br />\n<strong>Çiftlik /İstasyon:</strong> El Angel<br />\n<strong>Bölge / Altbölge:</strong> Santa Ana<br />\n<strong>Hasat: </strong>2026</p>\n<p>Filtre kahve olarak tüketmeden önce, kavurma tarihinden itibaren 12-15 gün dinlenmesi tavsiye edilir.</p>\n<p>Reçetemiz:</p>\n<p>Hario V60:</p>\n<p>18 gram kahve &#8211; 306 gram su</p>\n<p>91 C derece su</p>\n<p>2 parça döküş</p>\n<p>Ön demleme 56 gram su ile yapıyoruz ve bir kaşıkla ileri geri sağa sola tek hamle ile karıştırıyoruz.</p>\n<p>35. saniyeye kadar bekliyoruz.</p>\n<p>Ardından kalan suyun tamamını dairesel şekilde döküyoruz.</p>\n<p>Toplam su, 2.15-2.15 dakika civarında bitecek şekilde öğütme boyutunuzu ayarlayabilirsiniz.</p>\n<p>Filtre olarak, Cafec TH3 tercih edebilirsiniz.</p>",
+      "on_sale": true,
+      "prices": {
+        "price": "85000",
+        "regular_price": "85000",
+        "sale_price": "85000",
+        "price_range": {
+          "min_amount": "85000",
+          "max_amount": "306000"
+        },
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "₺",
+        "currency_suffix": ""
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\">&#8378;</span>850,00</span> &ndash; <span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\">&#8378;</span>3.060,00</span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 5707,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-scaled.jpeg 1920w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-225x300.jpeg 225w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-768x1024.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-1152x1536.jpeg 1152w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-1536x2048.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-600x800.jpeg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3009",
+          "alt": ""
+        },
+        {
+          "id": 2127,
+          "src": "https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-scaled.jpg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-300x300.jpg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-scaled.jpg 1920w, https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-225x300.jpg 225w, https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-768x1024.jpg 768w, https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-1152x1536.jpg 1152w, https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-1536x2048.jpg 1536w, https://fam.coffee/wp-content/uploads/2022/02/IMG_3032-600x800.jpg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3032",
+          "alt": ""
+        },
+        {
+          "id": 5706,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-scaled.jpeg 1920w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-225x300.jpeg 225w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-768x1024.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-1152x1536.jpeg 1152w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-1536x2048.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3016-600x800.jpeg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3016",
+          "alt": ""
+        },
+        {
+          "id": 5696,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-scaled.jpeg 2560w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-300x225.jpeg 300w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-1024x768.jpeg 1024w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-768x576.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-1536x1152.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-2048x1536.jpeg 2048w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3066-1-600x450.jpeg 600w",
+          "sizes": "(max-width: 2560px) 100vw, 2560px",
+          "name": "IMG_3066",
+          "alt": ""
+        },
+        {
+          "id": 5704,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-scaled.jpeg 1920w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-225x300.jpeg 225w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-768x1024.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-1152x1536.jpeg 1152w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-1536x2048.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3021-600x800.jpeg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3021",
+          "alt": ""
+        },
+        {
+          "id": 5695,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-scaled.jpeg 2560w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-300x225.jpeg 300w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-1024x768.jpeg 1024w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-768x576.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-1536x1152.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-2048x1536.jpeg 2048w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3065-1-600x450.jpeg 600w",
+          "sizes": "(max-width: 2560px) 100vw, 2560px",
+          "name": "IMG_3065",
+          "alt": ""
+        },
+        {
+          "id": 5692,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-scaled.jpeg 2560w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-300x225.jpeg 300w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-1024x768.jpeg 1024w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-768x576.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-1536x1152.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-2048x1536.jpeg 2048w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3004-2-1-600x450.jpeg 600w",
+          "sizes": "(max-width: 2560px) 100vw, 2560px",
+          "name": "IMG_3004 2",
+          "alt": ""
+        }
+      ],
+      "categories": [
+        {
+          "id": 157,
+          "name": "Filtre",
+          "slug": "filtre",
+          "link": "https://fam.coffee/product-category/kahve/filtre/"
+        },
+        {
+          "id": 153,
+          "name": "Kahve",
+          "slug": "kahve",
+          "link": "https://fam.coffee/product-category/kahve/"
+        }
+      ],
+      "tags": [
+        {
+          "id": 266,
+          "name": "anaerobic",
+          "slug": "anaerobic",
+          "link": "https://fam.coffee/product-tag/anaerobic/"
+        },
+        {
+          "id": 256,
+          "name": "bourbon",
+          "slug": "bourbon",
+          "link": "https://fam.coffee/product-tag/bourbon/"
+        },
+        {
+          "id": 254,
+          "name": "burundi",
+          "slug": "burundi",
+          "link": "https://fam.coffee/product-tag/burundi/"
+        },
+        {
+          "id": 362,
+          "name": "direct trade",
+          "slug": "direct-trade",
+          "link": "https://fam.coffee/product-tag/direct-trade/"
+        },
+        {
+          "id": 370,
+          "name": "el angel",
+          "slug": "el-angel",
+          "link": "https://fam.coffee/product-tag/el-angel/"
+        },
+        {
+          "id": 267,
+          "name": "el salvador",
+          "slug": "el-salvador",
+          "link": "https://fam.coffee/product-tag/el-salvador/"
+        },
+        {
+          "id": 209,
+          "name": "espresso",
+          "slug": "espresso",
+          "link": "https://fam.coffee/product-tag/espresso/"
+        },
+        {
+          "id": 210,
+          "name": "etiyopya",
+          "slug": "etiyopya",
+          "link": "https://fam.coffee/product-tag/etiyopya/"
+        },
+        {
+          "id": 78,
+          "name": "filtre",
+          "slug": "filtre",
+          "link": "https://fam.coffee/product-tag/filtre/"
+        },
+        {
+          "id": 260,
+          "name": "filtre kahve",
+          "slug": "filtre-kahve",
+          "link": "https://fam.coffee/product-tag/filtre-kahve/"
+        },
+        {
+          "id": 246,
+          "name": "gigesa",
+          "slug": "gigesa",
+          "link": "https://fam.coffee/product-tag/gigesa/"
+        },
+        {
+          "id": 245,
+          "name": "guji",
+          "slug": "guji",
+          "link": "https://fam.coffee/product-tag/guji/"
+        },
+        {
+          "id": 247,
+          "name": "heirloom",
+          "slug": "heirloom",
+          "link": "https://fam.coffee/product-tag/heirloom/"
+        },
+        {
+          "id": 74,
+          "name": "kahve",
+          "slug": "kahve",
+          "link": "https://fam.coffee/product-tag/kahve/"
+        },
+        {
+          "id": 259,
+          "name": "karamel",
+          "slug": "karamel",
+          "link": "https://fam.coffee/product-tag/karamel/"
+        },
+        {
+          "id": 255,
+          "name": "kayanza",
+          "slug": "kayanza",
+          "link": "https://fam.coffee/product-tag/kayanza/"
+        },
+        {
+          "id": 264,
+          "name": "la fany",
+          "slug": "la-fany",
+          "link": "https://fam.coffee/product-tag/la-fany/"
+        },
+        {
+          "id": 257,
+          "name": "meyve suyu",
+          "slug": "meyve-suyu",
+          "link": "https://fam.coffee/product-tag/meyve-suyu/"
+        },
+        {
+          "id": 249,
+          "name": "natural",
+          "slug": "natural",
+          "link": "https://fam.coffee/product-tag/natural/"
+        },
+        {
+          "id": 248,
+          "name": "nitelikli kahve",
+          "slug": "nitelikli-kahve",
+          "link": "https://fam.coffee/product-tag/nitelikli-kahve/"
+        },
+        {
+          "id": 265,
+          "name": "pacamara",
+          "slug": "pacamara",
+          "link": "https://fam.coffee/product-tag/pacamara/"
+        },
+        {
+          "id": 361,
+          "name": "pacas",
+          "slug": "pacas",
+          "link": "https://fam.coffee/product-tag/pacas/"
+        },
+        {
+          "id": 268,
+          "name": "red bourbon",
+          "slug": "red-bourbon",
+          "link": "https://fam.coffee/product-tag/red-bourbon/"
+        },
+        {
+          "id": 294,
+          "name": "siberia",
+          "slug": "siberia",
+          "link": "https://fam.coffee/product-tag/siberia/"
+        },
+        {
+          "id": 331,
+          "name": "sl28",
+          "slug": "sl28",
+          "link": "https://fam.coffee/product-tag/sl28/"
+        },
+        {
+          "id": 206,
+          "name": "specialty coffee",
+          "slug": "specialty-coffee",
+          "link": "https://fam.coffee/product-tag/specialty-coffee/"
+        },
+        {
+          "id": 258,
+          "name": "vişne",
+          "slug": "visne",
+          "link": "https://fam.coffee/product-tag/visne/"
+        },
+        {
+          "id": 368,
+          "name": "wawshed",
+          "slug": "wawshed",
+          "link": "https://fam.coffee/product-tag/wawshed/"
+        },
+        {
+          "id": 252,
+          "name": "yıkanmış",
+          "slug": "yikanmis",
+          "link": "https://fam.coffee/product-tag/yikanmis/"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Öğütme",
+          "taxonomy": null,
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 0,
+              "name": "Çekirdek",
+              "slug": "Çekirdek"
+            },
+            {
+              "id": 0,
+              "name": "Hario V60",
+              "slug": "Hario V60"
+            },
+            {
+              "id": 0,
+              "name": "Mokapot",
+              "slug": "Mokapot"
+            },
+            {
+              "id": 0,
+              "name": "Aeropress",
+              "slug": "Aeropress"
+            },
+            {
+              "id": 0,
+              "name": "French Press",
+              "slug": "French Press"
+            },
+            {
+              "id": 0,
+              "name": "Makine",
+              "slug": "Makine"
+            },
+            {
+              "id": 0,
+              "name": "Türk Kahvesi",
+              "slug": "Türk Kahvesi"
+            }
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Gramaj",
+          "taxonomy": null,
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 0,
+              "name": "250 GR",
+              "slug": "250 GR"
+            },
+            {
+              "id": 0,
+              "name": "1 KG",
+              "slug": "1 KG"
+            }
+          ]
+        }
+      ],
+      "variations": [
+        {
+          "id": 6140,
+          "attributes": [
+            {
+              "name": "Öğütme",
+              "value": null
+            },
+            {
+              "name": "Gramaj",
+              "value": "250 GR"
+            }
+          ]
+        },
+        {
+          "id": 6141,
+          "attributes": [
+            {
+              "name": "Öğütme",
+              "value": null
+            },
+            {
+              "name": "Gramaj",
+              "value": "1 KG"
+            }
+          ]
+        }
+      ],
+      "has_options": true,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "sold_individually": false,
+      "add_to_cart": {
+        "text": "Seçenekler",
+        "description": "&ldquo;El Angel &#8211; SL28&rdquo; için seçenekleri seçin",
+        "url": "https://fam.coffee/product/el-angel-sl28/",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "extensions": {}
+    }
+  ],
+  "variations": [
+    {
+      "id": 6155,
+      "name": "Siberia &#8211; Pacamara &#8211; Espresso",
+      "slug": "mam-guatelama-2021-espresso-filtre-58",
+      "parent": 6153,
+      "type": "variation",
+      "variation": "Gramaj: 1 KG",
+      "permalink": "https://fam.coffee/product/siberia-pacamara-2/?attribute_gramaj=1+KG",
+      "sku": "siberia-pacamara-espresso-2",
+      "short_description": "",
+      "description": "",
+      "on_sale": true,
+      "prices": {
+        "price": "252000",
+        "regular_price": "280000",
+        "sale_price": "252000",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "₺",
+        "currency_suffix": ""
+      },
+      "price_html": "<del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\">&#8378;</span>2.800,00</span></del> <span class=\"screen-reader-text\">Orijinal fiyat: &#8378;2.800,00.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\">&#8378;</span>2.520,00</span></ins><span class=\"screen-reader-text\">Şu andaki fiyat: &#8378;2.520,00.</span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 5699,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-scaled.jpeg 1920w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-225x300.jpeg 225w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-768x1024.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-1152x1536.jpeg 1152w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-1536x2048.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-600x800.jpeg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3050",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "attributes": [],
+      "variations": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "sold_individually": false,
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Siberia &#8211; Pacamara &#8211; Espresso &#8211; 1 KG”",
+        "url": "https://fam.coffee/product/siberia-pacamara-2/?attribute_gramaj=1+KG&#038;variation_id=6155&#038;add-to-cart=6153",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "extensions": {}
+    },
+    {
+      "id": 6154,
+      "name": "Siberia &#8211; Pacamara &#8211; Espresso",
+      "slug": "mam-guatelama-2021-cekirdek-filtre-59",
+      "parent": 6153,
+      "type": "variation",
+      "variation": "Gramaj: 250 GR",
+      "permalink": "https://fam.coffee/product/siberia-pacamara-2/?attribute_gramaj=250+GR",
+      "sku": "siberia-pacamara-espresso-1",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "70000",
+        "regular_price": "70000",
+        "sale_price": "70000",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "₺",
+        "currency_suffix": ""
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\">&#8378;</span>700,00</span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 5699,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-scaled.jpeg 1920w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-225x300.jpeg 225w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-768x1024.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-1152x1536.jpeg 1152w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-1536x2048.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3050-600x800.jpeg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3050",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "attributes": [],
+      "variations": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "sold_individually": false,
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Siberia &#8211; Pacamara &#8211; Espresso &#8211; 250 GR”",
+        "url": "https://fam.coffee/product/siberia-pacamara-2/?attribute_gramaj=250+GR&#038;variation_id=6154&#038;add-to-cart=6153",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "extensions": {}
+    },
+    {
+      "id": 6141,
+      "name": "El Angel &#8211; SL28",
+      "slug": "mam-guatelama-2021-espresso-filtre-56",
+      "parent": 6139,
+      "type": "variation",
+      "variation": "Gramaj: 1 KG",
+      "permalink": "https://fam.coffee/product/el-angel-sl28/?attribute_gramaj=1+KG",
+      "sku": "el-angel-2",
+      "short_description": "",
+      "description": "",
+      "on_sale": true,
+      "prices": {
+        "price": "306000",
+        "regular_price": "340000",
+        "sale_price": "306000",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "₺",
+        "currency_suffix": ""
+      },
+      "price_html": "<del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\">&#8378;</span>3.400,00</span></del> <span class=\"screen-reader-text\">Orijinal fiyat: &#8378;3.400,00.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\">&#8378;</span>3.060,00</span></ins><span class=\"screen-reader-text\">Şu andaki fiyat: &#8378;3.060,00.</span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 5707,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-scaled.jpeg 1920w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-225x300.jpeg 225w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-768x1024.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-1152x1536.jpeg 1152w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-1536x2048.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-600x800.jpeg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3009",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "attributes": [],
+      "variations": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "sold_individually": false,
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “El Angel &#8211; SL28 &#8211; 1 KG”",
+        "url": "https://fam.coffee/product/el-angel-sl28/?attribute_gramaj=1+KG&#038;variation_id=6141&#038;add-to-cart=6139",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "extensions": {}
+    },
+    {
+      "id": 6140,
+      "name": "El Angel &#8211; SL28",
+      "slug": "mam-guatelama-2021-cekirdek-filtre-57",
+      "parent": 6139,
+      "type": "variation",
+      "variation": "Gramaj: 250 GR",
+      "permalink": "https://fam.coffee/product/el-angel-sl28/?attribute_gramaj=250+GR",
+      "sku": "el-angel-1",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "85000",
+        "regular_price": "85000",
+        "sale_price": "85000",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "₺",
+        "currency_suffix": ""
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\">&#8378;</span>850,00</span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 5707,
+          "src": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-scaled.jpeg",
+          "thumbnail": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-300x300.jpeg",
+          "srcset": "https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-scaled.jpeg 1920w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-225x300.jpeg 225w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-768x1024.jpeg 768w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-1152x1536.jpeg 1152w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-1536x2048.jpeg 1536w, https://fam.coffee/wp-content/uploads/2025/06/IMG_3009-600x800.jpeg 600w",
+          "sizes": "(max-width: 1920px) 100vw, 1920px",
+          "name": "IMG_3009",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "attributes": [],
+      "variations": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "sold_individually": false,
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “El Angel &#8211; SL28 &#8211; 250 GR”",
+        "url": "https://fam.coffee/product/el-angel-sl28/?attribute_gramaj=250+GR&#038;variation_id=6140&#038;add-to-cart=6139",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "extensions": {}
+    }
+  ]
+}

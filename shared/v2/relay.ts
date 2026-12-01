@@ -4,7 +4,7 @@ import { timingSafeEqual } from 'node:crypto';
 // it only fetches hosts the caller lists (sources marked runsFrom: 'relay'), only with GET, only for a caller
 // holding the shared token, and always with the crawler's own identity. See docs/crawl-relay.md.
 
-const PASS_THROUGH = ['content-type', 'location', 'retry-after'];
+const PASS_THROUGH = ['content-type', 'location', 'retry-after', 'x-wp-totalpages'];
 
 /** The answer for a caller without the shared token, or null when the token matches. */
 function refuse(request: Request, token: string | undefined): Response | null {
