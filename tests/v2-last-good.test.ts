@@ -124,13 +124,14 @@ test('the daily-limit error stops the rest of the request; a plain SQL error doe
   sqlite.sqlite.close();
 });
 
-test('only the unfiltered newest listing has a last-good copy, one per page', () => {
-  assert.equal(lastGoodListingName({ origin: [], process: [], taste: [], roaster: [], sort: 'newest', page: 2, perPage: 24 }), 'listing:newest:24:2');
-  assert.equal(lastGoodListingName({}), 'listing:newest:24:1');
+test('only the unfiltered balanced listing has a last-good copy, one per page', () => {
+  assert.equal(lastGoodListingName({ origin: [], process: [], taste: [], roaster: [], sort: 'balanced', page: 2, perPage: 24 }), 'listing:balanced:24:2');
+  assert.equal(lastGoodListingName({}), 'listing:balanced:24:1');
   assert.equal(lastGoodListingName({ origin: ['Kenya'] }), null);
   assert.equal(lastGoodListingName({ search: 'geisha' }), null);
-  assert.equal(lastGoodListingName({ search: '  ' }), 'listing:newest:24:1');
+  assert.equal(lastGoodListingName({ search: '  ' }), 'listing:balanced:24:1');
   assert.equal(lastGoodListingName({ priceMax: 500 }), null);
+  assert.equal(lastGoodListingName({ sort: 'newest' }), null);
   assert.equal(lastGoodListingName({ sort: 'price_asc' }), null);
   assert.equal(lastGoodListingName({ event: 'NEW' }), null);
 });

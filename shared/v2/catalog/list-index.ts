@@ -175,8 +175,20 @@ export function indexMatches(index: ListIndex, filters: CatalogFilters): ListInd
       return createdAt !== undefined && (since === null || binary(createdAt, since) >= 0);
     });
   }
-  const sort: ListSort = (LIST_SORTS as readonly string[]).includes(filters.sort ?? 'newest')
-    ? ((filters.sort ?? 'newest') as ListSort)
-    : 'newest';
+  const requested = filters.sort ?? 'balanced';
+  if (requested === 'balanced' || !(LIST_SORTS as readonly string[]).includes(requested)) {
+    const matches = index.order.newest
+      .map((at) => index.coffees[at])
+      .filter((coffee) => tests.every((test) => test(coffee)));
+    const seenByRoaster = new Map<string, number>();
+    const ranked = matches.map((coffee, idx) => {
+      const rank = seenByRoaster.get(coffee[1]) ?? 0;
+      seenByRoaster.set(coffee[1], rank + 1);
+      return { coffee, rank, idx };
+    });
+    ranked.sort((a, b) => a.rank - b.rank || a.idx - b.idx);
+    return ranked.map((item) => item.coffee);
+  }
+  const sort = requested as ListSort;
   return index.order[sort].map((at) => index.coffees[at]).filter((coffee) => tests.every((test) => test(coffee)));
 }

@@ -7,7 +7,7 @@ import type { SourceCoffee, SourceCrawl } from './types.js';
 
 /** Bump whenever a parser, crawl-side filter or roaster config change alters which products a crawl discovers:
  * a coffee first seen in the first run after a bump is not evidence of a new arrival (shared/v2/catalog/sql.ts GENUINE_NEW). */
-export const PARSER_VERSION = 'v2-source-7-single-sku';
+export const PARSER_VERSION = 'v2-source-8-specialty-balance';
 /** The crawler's one honest identity, sent on every request, direct or relayed. */
 export const CRAWLER_HEADERS = { 'User-Agent': 'CoffeeDiscovery/2.0 (public coffee catalog; no challenge bypass)', Accept: 'application/json,text/html' };
 
@@ -37,10 +37,11 @@ export async function crawlRoaster(config: RoasterConfig, options: CrawlOptions 
       }
       if (!result.complete) throw new Error('Pagination limit reached before Shopify discovery completed.');
     } else if (config.platform === 'woocommerce') {
+      const perPage = bounded(config.pageSize ?? 100, 1, 100);
       let totalPages: number | null = null;
       for (let page = 1; page <= maxPages; page++) {
         const url = new URL('/wp-json/wc/store/v1/products', config.shopUrl);
-        url.searchParams.set('per_page', '100'); url.searchParams.set('page', String(page));
+        url.searchParams.set('per_page', String(perPage)); url.searchParams.set('page', String(page));
         if (config.categoryId) url.searchParams.set('category', String(config.categoryId));
         const response = await request(url.toString());
         const entries = list(JSON.parse(response.body));
@@ -74,7 +75,7 @@ export async function crawlRoaster(config: RoasterConfig, options: CrawlOptions 
           const details = (product.variations == null ? [] : list(product.variations)).map(ref => variations.get(sourceId(record(ref).id)!));
           appendDistinct(result.products, [parseWooProduct(product, details, config)]);
         }
-        if ((totalPages != null && page >= totalPages) || (totalPages == null && entries.length < 100)) { result.complete = true; break; }
+        if ((totalPages != null && page >= totalPages) || (totalPages == null && entries.length < perPage)) { result.complete = true; break; }
       }
       if (!result.complete) throw new Error('Pagination limit reached before WooCommerce discovery completed.');
     } else if (config.structuredDataParser === 'parsa-catalog') {

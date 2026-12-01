@@ -79,11 +79,52 @@ describe('wave-2 sources are proven offline from recorded responses', () => {
     assert.deepEqual(summary(result.products)[0], ['Italian Espresso Blend', [[250, 435, false], [1000, 1566, false]]]);
   });
 
-  it('are configured and unique; all but Vitus (sold out) passed the 2026-10-05 review', () => {
+  it('are configured and unique; wave-2 sources including Vitus are qualified', () => {
     const added = ['coffee-sapiens', 'lot-coffee', 'caffe-di-toee', 'mayard', 'vitus'];
     assert.equal(new Set(ALL_ROASTER_CONFIGS.map(c => c.slug)).size, ALL_ROASTER_CONFIGS.length);
-    for (const slug of added) { assert.ok(config(slug), slug); assert.equal(isQualifiedSource(slug), slug !== 'vitus', slug); }
+    for (const slug of added) { assert.ok(config(slug), slug); assert.equal(isQualifiedSource(slug), true, slug); }
     assert.equal(config('caffe-di-toee').city, 'Ankara');
     assert.equal(config('lot-coffee').city, null);
+  });
+
+  it('Clean Cup (WooCommerce): specialty coffees parsed with kuruş pricing', async () => {
+    const fixture = await json('clean-cup-woocommerce.json');
+    const result = await crawlRoaster(config('clean-cup'), { ...noWait, fetch: async url => new URL(String(url)).searchParams.get('type') === 'variation'
+      ? respond(fixture.variations) : respond(fixture.products, { 'x-wp-totalpages': '1' }) });
+    assert.equal(result.complete, true);
+    assert.equal(result.products.length, 2);
+    assert.equal(result.products[0].offers.some(o => o.weightG === 250 && o.price === 760 && o.inStock), true);
+  });
+
+  it('Fam Coffee (WooCommerce): specialty coffees parsed with kuruş pricing', async () => {
+    const fixture = await json('fam-coffee-woocommerce.json');
+    const result = await crawlRoaster(config('fam-coffee'), { ...noWait, fetch: async url => new URL(String(url)).searchParams.get('type') === 'variation'
+      ? respond(fixture.variations) : respond(fixture.products, { 'x-wp-totalpages': '1' }) });
+    assert.equal(result.complete, true);
+    assert.equal(result.products.length, 2);
+    assert.equal(result.products[0].offers.some(o => o.weightG === 250 && o.price === 700 && o.inStock), true);
+  });
+
+  it('Ultra Coffee (Shopify): high-scoring micro-lots parsed cleanly', async () => {
+    const fixture = await json('ultra-coffee-shopify.json');
+    const result = await crawlRoaster(config('ultra-coffee'), { ...noWait, fetch: async () => respond({ products: fixture.products }) });
+    assert.equal(result.complete, true);
+    assert.equal(result.products.length, 3);
+    assert.equal(result.products.some(p => /GESHA/i.test(p.name)), true);
+  });
+
+  it('Zümrüt Karaca (Shopify): specialty lots parsed cleanly', async () => {
+    const fixture = await json('zumrut-karaca-shopify.json');
+    const result = await crawlRoaster(config('zumrut-karaca'), { ...noWait, fetch: async () => respond({ products: fixture.products }) });
+    assert.equal(result.complete, true);
+    assert.equal(result.products.length, 3);
+    assert.equal(result.products[0].offers.some(o => o.price === 725 && o.inStock), true);
+  });
+
+  it('wave-3 specialty sources are qualified and unique', () => {
+    for (const slug of ['clean-cup', 'fam-coffee', 'ultra-coffee', 'zumrut-karaca']) {
+      assert.ok(config(slug), slug);
+      assert.equal(isQualifiedSource(slug), true, slug);
+    }
   });
 });

@@ -35,6 +35,22 @@ function FeedSection({ title, href, coffees }: { title: string; href: string; co
 }
 
 const dayLabel = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', timeZone: 'Europe/Istanbul' });
+const daySeedFormat = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' });
+
+function fnv1a(input: string): number {
+  let hash = 0x811c9dc5;
+  for (let i = 0; i < input.length; i++) {
+    hash ^= input.charCodeAt(i);
+    hash = Math.imul(hash, 0x01000193);
+  }
+  return hash >>> 0;
+}
+
+/** Deterministic daily rotation so every roaster gets equal homepage visibility regardless of catalog size. */
+function pickDailyRoasters(roasters: CatalogRoaster[], now: number, limit: number): CatalogRoaster[] {
+  const day = daySeedFormat.format(now);
+  return [...roasters].sort((a, b) => fnv1a(`${day}:${a.slug}`) - fnv1a(`${day}:${b.slug}`) || a.slug.localeCompare(b.slug)).slice(0, limit);
+}
 
 /** Same card for every visitor on a given day; caches with the page. */
 function DayCard({ coffee, now }: { coffee: CatalogCoffee; now: number }) {
@@ -100,7 +116,7 @@ export default async function HomePage({ searchParams }: { searchParams?: Promis
       <FeedSection title="Fiyatı düşenler." href="/firsatlar" coffees={data.drops} />
       <FeedSection title="Tekrar raflarda." href="/yeni?event=RESTOCKED" coffees={data.restocked} />
       {data.roasters.length ? <section className="section-space"><div className="section-heading"><h2>Kavurucular.</h2><Link href="/kavurucular" className="text-link">{data.roasters.length} kavurucunun hepsi →</Link></div>
-        <ul className="grid-quad">{[...data.roasters].sort((a, b) => b.coffeeCount - a.coffeeCount).slice(0, 8).map(roaster => <li key={roaster.id}><Link href={`/kavurucu/${roaster.slug}`} className="flex h-full min-h-11 items-center gap-3.5 rounded-[14px] border border-line bg-surface px-[18px] py-4 hover:border-accent"><RoasterInitial name={roaster.name} size="sm" /><span><span className="block font-display text-lg">{roaster.name}</span><span className="text-[13px] text-muted">{roaster.city || 'Bağımsız kavurucu'}</span></span></Link></li>)}</ul>
+        <ul className="grid-quad">{pickDailyRoasters(data.roasters, now, 8).map(roaster => <li key={roaster.id}><Link href={`/kavurucu/${roaster.slug}`} className="flex h-full min-h-11 items-center gap-3.5 rounded-[14px] border border-line bg-surface px-[18px] py-4 hover:border-accent"><RoasterInitial name={roaster.name} size="sm" /><span><span className="block font-display text-lg">{roaster.name}</span><span className="text-[13px] text-muted">{roaster.city || 'Bağımsız kavurucu'}</span></span></Link></li>)}</ul>
       </section> : null}
     </> : <section className="section-space"><DataSourceNotice title="Kahveler şu an yüklenemiyor." message="Katalog bağlantısına ulaşamadık. Yeniden deneyebilir veya damak tadını keşfetmek için testi çözebilirsin." actionHref="/kahveler" actionLabel="Kataloğu yeniden aç" /></section>}
     {/* Fixed links, no catalog read: the written comparisons and the numbers page. */}

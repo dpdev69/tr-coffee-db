@@ -1,0 +1,1952 @@
+{
+  "products": [
+    {
+      "id": 95826,
+      "name": "Peru La Perla",
+      "slug": "peru-la-perla",
+      "parent": 0,
+      "type": "variable",
+      "variation": "",
+      "permalink": "https://cleancup.coffee/urun/peru-la-perla/",
+      "sku": "",
+      "short_description": "",
+      "description": "<p>Peru’dan damakta çok zengin ve zarif bir kahve. Kremamsı hissiyatıyla keyifli bir için sunuyor. Biz çok sevdik, sizlerinde beğeneceğinize eminiz. Afiyet olsun!</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">BÖLGE</h4>\n<p>San Ignacio</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">TÜR</h4>\n<p>Bourbon</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">RAKIM</h4>\n<p>1824</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">HASAT</h4>\n<p>2026</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">ÇİFTLİK</h4>\n<p>La Perla</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">ÇİFTÇİ</h4>\n<p>Maria Estela</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">CUPPING PUANI</h4>\n<p>86</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">İŞLEM</h4>\n<p>Naturel</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">TEDARİKÇİ</h4>\n<p style=\"text-align: center\">Fest Coffee Mission</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">TADIM NOTLARI</h4>\n<p>Narenciye, kurt üzümü, kremamsı gövde</p>\n<p>&nbsp;</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">KAHVE VE ÇİFTLİK HAKKINDA</h4>\n<p>Bu kahve mikrolotu, doğrudan ticaret (direct trade) modeliyle çalışan aile işletmesi çiftliklerden gelmektedir. La Perla çiftliğinin yüksek rakımlı arazilerinde yetiştirilmektedir. Tropikal iklim ve çevresindeki ormanlar sayesinde kahve ağaçları, üreticinin sürekli ilgi ve özeni altında, doğal koşullara yakın bir ortamda gelişir. Hasat, yalnızca olgunlaşmış kahve kirazlarının seçilerek toplanmasıyla gerçekleştirilir. Bu yöntem, fincandaki kalite tutarlılığının yüksek olmasını sağlar.</p>\n<p>San José de Lourdes, Ekvador sınırında bulunan Cajamarca bölgesindeki San Ignacio eyaletini oluşturan yedi idari bölgeden biridir. Yüksek rakımı ve killi-tınlı toprakları, nesiller boyunca Kuzey Peru&#8217;da olağanüstü kalitede kahve üretimine katkıda bulunmuştur.</p>\n<p>&nbsp;</p>",
+      "on_sale": false,
+      "prices": {
+        "price": "30400",
+        "regular_price": "30400",
+        "sale_price": "30400",
+        "price_range": {
+          "min_amount": "30400",
+          "max_amount": "258400"
+        },
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\" aria-hidden=\"true\">304,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span> <span aria-hidden=\"true\"> – </span> <span class=\"woocommerce-Price-amount amount\" aria-hidden=\"true\">2.584,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span><span class=\"screen-reader-text\">Fiyat aralığı: 304,00&nbsp;&#8378; &#8211; 2.584,00&nbsp;&#8378;</span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 95866,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "peru-la-perla-site",
+          "alt": ""
+        },
+        {
+          "id": 95878,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-scaled.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-430x601.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-scaled.jpg 1831w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-215x300.jpg 215w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-572x800.jpg 572w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-768x1074.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-1099x1536.jpg 1099w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-1465x2048.jpg 1465w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-430x601.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-700x979.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-150x210.jpg 150w",
+          "sizes": "(max-width: 1831px) 100vw, 1831px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-430x601.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-215x300.jpg 215w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-572x800.jpg 572w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-768x1074.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-1099x1536.jpg 1099w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-1465x2048.jpg 1465w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-700x979.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-150x210.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/perulaperla-scaled.jpg 1831w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "perulaperla",
+          "alt": ""
+        }
+      ],
+      "categories": [
+        {
+          "id": 42,
+          "name": "Espresso",
+          "slug": "espresso",
+          "link": "https://cleancup.coffee/urun-kategori/kahve/espresso/"
+        },
+        {
+          "id": 32,
+          "name": "Filtre",
+          "slug": "filtre",
+          "link": "https://cleancup.coffee/urun-kategori/kahve/filtre/"
+        }
+      ],
+      "tags": [
+        {
+          "id": 91,
+          "name": "filtre kahve",
+          "slug": "filtre-kahve",
+          "link": "https://cleancup.coffee/urun-etiketi/filtre-kahve/"
+        },
+        {
+          "id": 84,
+          "name": "kahve",
+          "slug": "kahve",
+          "link": "https://cleancup.coffee/urun-etiketi/kahve/"
+        },
+        {
+          "id": 309,
+          "name": "la perla",
+          "slug": "la-perla",
+          "link": "https://cleancup.coffee/urun-etiketi/la-perla/"
+        },
+        {
+          "id": 190,
+          "name": "natural",
+          "slug": "natural",
+          "link": "https://cleancup.coffee/urun-etiketi/natural/"
+        },
+        {
+          "id": 196,
+          "name": "peru",
+          "slug": "peru",
+          "link": "https://cleancup.coffee/urun-etiketi/peru/"
+        }
+      ],
+      "brands": [],
+      "attributes": [
+        {
+          "id": 4,
+          "name": "Kavurma",
+          "taxonomy": "pa_kavurma",
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 72,
+              "name": "Espresso",
+              "slug": "espresso"
+            },
+            {
+              "id": 71,
+              "name": "Filtre",
+              "slug": "filtre"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Gramaj",
+          "taxonomy": "pa_grammar",
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 198,
+              "name": "100 gr",
+              "slug": "100gr"
+            },
+            {
+              "id": 74,
+              "name": "1000 gr",
+              "slug": "1000gr"
+            },
+            {
+              "id": 73,
+              "name": "250 gr",
+              "slug": "250gr"
+            },
+            {
+              "id": 199,
+              "name": "500 gr",
+              "slug": "500gr"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "Öğütüm",
+          "taxonomy": "pa_ogutum",
+          "has_variations": false,
+          "terms": [
+            {
+              "id": 79,
+              "name": "Aeropress/Delter Coffee Press",
+              "slug": "aeropress-delter"
+            },
+            {
+              "id": 75,
+              "name": "Çekirdek",
+              "slug": "cekirdek"
+            },
+            {
+              "id": 77,
+              "name": "Chemex",
+              "slug": "chemed"
+            },
+            {
+              "id": 80,
+              "name": "Cold Drip",
+              "slug": "colddrip"
+            },
+            {
+              "id": 82,
+              "name": "Filtre Kahve Makinesi",
+              "slug": "filtrekahvemakinesi"
+            },
+            {
+              "id": 78,
+              "name": "French Press",
+              "slug": "frenchpress"
+            },
+            {
+              "id": 83,
+              "name": "Moka Pot",
+              "slug": "mokapot"
+            },
+            {
+              "id": 81,
+              "name": "Türk Kahvesi",
+              "slug": "turkkahvesi"
+            },
+            {
+              "id": 76,
+              "name": "V60",
+              "slug": "v60"
+            }
+          ]
+        }
+      ],
+      "variations": [
+        {
+          "id": 95831,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "espresso"
+            },
+            {
+              "name": "Gramaj",
+              "value": "100gr"
+            }
+          ]
+        },
+        {
+          "id": 95832,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "espresso"
+            },
+            {
+              "name": "Gramaj",
+              "value": "250gr"
+            }
+          ]
+        },
+        {
+          "id": 95833,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "espresso"
+            },
+            {
+              "name": "Gramaj",
+              "value": "500gr"
+            }
+          ]
+        },
+        {
+          "id": 95834,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "espresso"
+            },
+            {
+              "name": "Gramaj",
+              "value": "1000gr"
+            }
+          ]
+        },
+        {
+          "id": 95827,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "filtre"
+            },
+            {
+              "name": "Gramaj",
+              "value": "100gr"
+            }
+          ]
+        },
+        {
+          "id": 95828,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "filtre"
+            },
+            {
+              "name": "Gramaj",
+              "value": "250gr"
+            }
+          ]
+        },
+        {
+          "id": 95829,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "filtre"
+            },
+            {
+              "name": "Gramaj",
+              "value": "500gr"
+            }
+          ]
+        },
+        {
+          "id": 95830,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "filtre"
+            },
+            {
+              "name": "Gramaj",
+              "value": "1000gr"
+            }
+          ]
+        }
+      ],
+      "grouped_products": [],
+      "has_options": true,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Seçenekler",
+        "description": "&ldquo;Peru La Perla&rdquo; için seçenekleri seçin",
+        "url": "https://cleancup.coffee/urun/peru-la-perla/",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95826",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95826&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95813,
+      "name": "Honduras El Jardin Anaerobic",
+      "slug": "honduras-el-jardin-anaerobic",
+      "parent": 0,
+      "type": "variable",
+      "variation": "",
+      "permalink": "https://cleancup.coffee/urun/honduras-el-jardin-anaerobic/",
+      "sku": "",
+      "short_description": "",
+      "description": "<p>Honduras’dan tüm gün keyifle tüketebileceğiniz harika bir kahve. Kokuda meyvemsiliğini belli eden bu kahve üzüm notalarına ve kuru meyve hissiyatına sahip. Oldukça da tatlı. Keyifle tüketin!</p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tBÖLGE\t\t\t\t\t\t</h4>\n<p>Montecillos, La Paz</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tTÜR\t\t\t\t\t\t</h4>\n<p>Ihcafe 90</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tRAKIM\t\t\t\t\t\t</h4>\n<p>1600</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tHASAT\t\t\t\t\t\t</h4>\n<p>2026</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tÇİFTLİK\t\t\t\t\t\t</h4>\n<p>El Jardin</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tÇİFTÇİ\t\t\t\t\t\t</h4>\n<p>Mario Samuel Mejia Rodriguez</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tCUPPING PUANI\t\t\t\t\t\t</h4>\n<p>85.75</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tİŞLEM\t\t\t\t\t\t</h4>\n<p>Naturel Anaerobic</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tTEDARİKÇİ\t\t\t\t\t\t</h4>\n<p style=\"text-align: center\">Fest Coffee Mission</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tTADIM NOTLARI\t\t\t\t\t\t</h4>\n<p>Kuru Meyveler, Üzüm, Tatlı</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>\n<h4 class=\"info-box-title title box-title-style-default wd-fontsize-s\" data-elementor-setting-key=\"title\">\n\t\t\t\t\t\t\t\tKAHVE VE ÇİFTLİK HAKKINDA\t\t\t\t\t\t</h4>\n<p>El Jardin, 1981 yılında kurulmuş olup Mario Samuel Mejia Rodriguez tarafından babasından miras alınmıştır. Aile, 4 nesildir kahve yetiştiriciliği yapmaktadır ve şu anda farklı pazarlara ulaşmak için yüksek kaliteli kahve üretimine ilgi duymaktadır.</p>\n<p>El Jardín, Honduras&#8217;ın güneybatısında, Montecillos Rezervi yakınlarındaki La Paz bölgesinde, 1400 &#8211; 1650 metre rakımda yer almaktadır. Bu bölge, yerli Lenca halkı tarafından &#8220;taşın yeri&#8221; olarak adlandırılır, çünkü bölge dağlık araziye ve yoğun orman örtüsüne sahiptir. La Paz, kil tınlı topraklara ve ılıman bir iklime sahiptir, bu da kahve bitkilerinin daha az gün ışığı almasına ve dolayısıyla daha az hacimde, ancak daha yüksek kalitede kahve üretmesine neden olur.</p>\n<p>\t\t\t\t\t\t\t\t\t<a href=\"#\" aria-label=\"Bilgi kutusu bağlantısı\"></a></p>",
+      "on_sale": false,
+      "prices": {
+        "price": "29200",
+        "regular_price": "29200",
+        "sale_price": "29200",
+        "price_range": {
+          "min_amount": "29200",
+          "max_amount": "248200"
+        },
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\" aria-hidden=\"true\">292,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span> <span aria-hidden=\"true\"> – </span> <span class=\"woocommerce-Price-amount amount\" aria-hidden=\"true\">2.482,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span><span class=\"screen-reader-text\">Fiyat aralığı: 292,00&nbsp;&#8378; &#8211; 2.482,00&nbsp;&#8378;</span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 94949,
+          "src": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "honduras-jardin-site",
+          "alt": ""
+        },
+        {
+          "id": 95869,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-430x323.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3.jpg 1600w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-400x300.jpg 400w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-1067x800.jpg 1067w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-768x576.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-1536x1152.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-430x323.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-700x525.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-150x113.jpg 150w",
+          "sizes": "(max-width: 1600px) 100vw, 1600px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-430x323.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-400x300.jpg 400w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-1067x800.jpg 1067w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-768x576.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-1536x1152.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-700x525.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3-150x113.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-3.jpg 1600w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "eljardinanaerobic2026-3",
+          "alt": ""
+        },
+        {
+          "id": 95870,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-430x573.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026.jpg 1200w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-225x300.jpg 225w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-600x800.jpg 600w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-768x1024.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-1152x1536.jpg 1152w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-430x573.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-700x933.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-150x200.jpg 150w",
+          "sizes": "(max-width: 1200px) 100vw, 1200px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-430x573.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-225x300.jpg 225w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-600x800.jpg 600w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-768x1024.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-1152x1536.jpg 1152w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-700x933.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026-150x200.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/eljardinanaerobic2026.jpg 1200w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "eljardinanaerobic2026",
+          "alt": ""
+        }
+      ],
+      "categories": [
+        {
+          "id": 32,
+          "name": "Filtre",
+          "slug": "filtre",
+          "link": "https://cleancup.coffee/urun-kategori/kahve/filtre/"
+        }
+      ],
+      "tags": [
+        {
+          "id": 205,
+          "name": "anaerobic",
+          "slug": "anaerobic",
+          "link": "https://cleancup.coffee/urun-etiketi/anaerobic/"
+        },
+        {
+          "id": 300,
+          "name": "anaerobic natural",
+          "slug": "anaerobic-natural",
+          "link": "https://cleancup.coffee/urun-etiketi/anaerobic-natural/"
+        },
+        {
+          "id": 247,
+          "name": "el jardin",
+          "slug": "el-jardin",
+          "link": "https://cleancup.coffee/urun-etiketi/el-jardin/"
+        },
+        {
+          "id": 91,
+          "name": "filtre kahve",
+          "slug": "filtre-kahve",
+          "link": "https://cleancup.coffee/urun-etiketi/filtre-kahve/"
+        },
+        {
+          "id": 224,
+          "name": "honduras",
+          "slug": "honduras",
+          "link": "https://cleancup.coffee/urun-etiketi/honduras/"
+        },
+        {
+          "id": 84,
+          "name": "kahve",
+          "slug": "kahve",
+          "link": "https://cleancup.coffee/urun-etiketi/kahve/"
+        },
+        {
+          "id": 190,
+          "name": "natural",
+          "slug": "natural",
+          "link": "https://cleancup.coffee/urun-etiketi/natural/"
+        }
+      ],
+      "brands": [],
+      "attributes": [
+        {
+          "id": 4,
+          "name": "Kavurma",
+          "taxonomy": "pa_kavurma",
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 71,
+              "name": "Filtre",
+              "slug": "filtre"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Gramaj",
+          "taxonomy": "pa_grammar",
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 198,
+              "name": "100 gr",
+              "slug": "100gr"
+            },
+            {
+              "id": 74,
+              "name": "1000 gr",
+              "slug": "1000gr"
+            },
+            {
+              "id": 73,
+              "name": "250 gr",
+              "slug": "250gr"
+            },
+            {
+              "id": 199,
+              "name": "500 gr",
+              "slug": "500gr"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "Öğütüm",
+          "taxonomy": "pa_ogutum",
+          "has_variations": false,
+          "terms": [
+            {
+              "id": 79,
+              "name": "Aeropress/Delter Coffee Press",
+              "slug": "aeropress-delter"
+            },
+            {
+              "id": 75,
+              "name": "Çekirdek",
+              "slug": "cekirdek"
+            },
+            {
+              "id": 77,
+              "name": "Chemex",
+              "slug": "chemed"
+            },
+            {
+              "id": 80,
+              "name": "Cold Drip",
+              "slug": "colddrip"
+            },
+            {
+              "id": 82,
+              "name": "Filtre Kahve Makinesi",
+              "slug": "filtrekahvemakinesi"
+            },
+            {
+              "id": 78,
+              "name": "French Press",
+              "slug": "frenchpress"
+            },
+            {
+              "id": 83,
+              "name": "Moka Pot",
+              "slug": "mokapot"
+            },
+            {
+              "id": 81,
+              "name": "Türk Kahvesi",
+              "slug": "turkkahvesi"
+            },
+            {
+              "id": 76,
+              "name": "V60",
+              "slug": "v60"
+            }
+          ]
+        }
+      ],
+      "variations": [
+        {
+          "id": 95814,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "filtre"
+            },
+            {
+              "name": "Gramaj",
+              "value": "100gr"
+            }
+          ]
+        },
+        {
+          "id": 95815,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "filtre"
+            },
+            {
+              "name": "Gramaj",
+              "value": "250gr"
+            }
+          ]
+        },
+        {
+          "id": 95816,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "filtre"
+            },
+            {
+              "name": "Gramaj",
+              "value": "500gr"
+            }
+          ]
+        },
+        {
+          "id": 95817,
+          "attributes": [
+            {
+              "name": "Kavurma",
+              "value": "filtre"
+            },
+            {
+              "name": "Gramaj",
+              "value": "1000gr"
+            }
+          ]
+        }
+      ],
+      "grouped_products": [],
+      "has_options": true,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Seçenekler",
+        "description": "&ldquo;Honduras El Jardin Anaerobic&rdquo; için seçenekleri seçin",
+        "url": "https://cleancup.coffee/urun/honduras-el-jardin-anaerobic/",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95813",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95813&per_page=10"
+          }
+        ]
+      }
+    }
+  ],
+  "variations": [
+    {
+      "id": 95834,
+      "name": "Peru La Perla",
+      "slug": "honduras-el-jardin-anaerobic-kopya-1000-gr-espresso",
+      "parent": 95826,
+      "type": "variation",
+      "variation": "Kavurma: Espresso, Gramaj: 1000 gr",
+      "permalink": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=espresso&attribute_pa_grammar=1000gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "258400",
+        "regular_price": "258400",
+        "sale_price": "258400",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">2.584,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 95866,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "peru-la-perla-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Peru La Perla &#8211; Espresso, 1000 gr”",
+        "url": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=espresso&#038;attribute_pa_grammar=1000gr&#038;variation_id=95834&#038;add-to-cart=95826",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95834",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95826"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95834&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95833,
+      "name": "Peru La Perla",
+      "slug": "honduras-el-jardin-anaerobic-kopya-500-gr-espresso",
+      "parent": 95826,
+      "type": "variation",
+      "variation": "Kavurma: Espresso, Gramaj: 500 gr",
+      "permalink": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=espresso&attribute_pa_grammar=500gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "152000",
+        "regular_price": "152000",
+        "sale_price": "152000",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">1.520,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 95866,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "peru-la-perla-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Peru La Perla &#8211; Espresso, 500 gr”",
+        "url": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=espresso&#038;attribute_pa_grammar=500gr&#038;variation_id=95833&#038;add-to-cart=95826",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95833",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95826"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95833&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95832,
+      "name": "Peru La Perla",
+      "slug": "honduras-el-jardin-anaerobic-kopya-250-gr-espresso",
+      "parent": 95826,
+      "type": "variation",
+      "variation": "Kavurma: Espresso, Gramaj: 250 gr",
+      "permalink": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=espresso&attribute_pa_grammar=250gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "76000",
+        "regular_price": "76000",
+        "sale_price": "76000",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">760,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 95866,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "peru-la-perla-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Peru La Perla &#8211; Espresso, 250 gr”",
+        "url": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=espresso&#038;attribute_pa_grammar=250gr&#038;variation_id=95832&#038;add-to-cart=95826",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95832",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95826"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95832&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95831,
+      "name": "Peru La Perla",
+      "slug": "honduras-el-jardin-anaerobic-kopya-100-gr-espresso",
+      "parent": 95826,
+      "type": "variation",
+      "variation": "Kavurma: Espresso, Gramaj: 100 gr",
+      "permalink": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=espresso&attribute_pa_grammar=100gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "30400",
+        "regular_price": "30400",
+        "sale_price": "30400",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">304,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 95866,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "peru-la-perla-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Peru La Perla &#8211; Espresso, 100 gr”",
+        "url": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=espresso&#038;attribute_pa_grammar=100gr&#038;variation_id=95831&#038;add-to-cart=95826",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95831",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95826"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95831&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95830,
+      "name": "Peru La Perla",
+      "slug": "costa-rica-las-torres-anaerobic-1000-gr-filtre-13",
+      "parent": 95826,
+      "type": "variation",
+      "variation": "Kavurma: Filtre, Gramaj: 1000 gr",
+      "permalink": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=filtre&attribute_pa_grammar=1000gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "258400",
+        "regular_price": "258400",
+        "sale_price": "258400",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">2.584,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 95866,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "peru-la-perla-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Peru La Perla &#8211; Filtre, 1000 gr”",
+        "url": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=filtre&#038;attribute_pa_grammar=1000gr&#038;variation_id=95830&#038;add-to-cart=95826",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95830",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95826"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95830&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95829,
+      "name": "Peru La Perla",
+      "slug": "costa-rica-las-torres-anaerobic-500-gr-filtre-13",
+      "parent": 95826,
+      "type": "variation",
+      "variation": "Kavurma: Filtre, Gramaj: 500 gr",
+      "permalink": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=filtre&attribute_pa_grammar=500gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "152000",
+        "regular_price": "152000",
+        "sale_price": "152000",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">1.520,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 95866,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "peru-la-perla-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Peru La Perla &#8211; Filtre, 500 gr”",
+        "url": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=filtre&#038;attribute_pa_grammar=500gr&#038;variation_id=95829&#038;add-to-cart=95826",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95829",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95826"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95829&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95828,
+      "name": "Peru La Perla",
+      "slug": "costa-rica-las-torres-anaerobic-250-gr-filtre-13",
+      "parent": 95826,
+      "type": "variation",
+      "variation": "Kavurma: Filtre, Gramaj: 250 gr",
+      "permalink": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=filtre&attribute_pa_grammar=250gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "76000",
+        "regular_price": "76000",
+        "sale_price": "76000",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">760,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 95866,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "peru-la-perla-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Peru La Perla &#8211; Filtre, 250 gr”",
+        "url": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=filtre&#038;attribute_pa_grammar=250gr&#038;variation_id=95828&#038;add-to-cart=95826",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95828",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95826"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95828&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95827,
+      "name": "Peru La Perla",
+      "slug": "costa-rica-las-torres-anaerobic-100-gr-filtre-13",
+      "parent": 95826,
+      "type": "variation",
+      "variation": "Kavurma: Filtre, Gramaj: 100 gr",
+      "permalink": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=filtre&attribute_pa_grammar=100gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "30400",
+        "regular_price": "30400",
+        "sale_price": "30400",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">304,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 95866,
+          "src": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2026/11/peru-la-perla-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "peru-la-perla-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Peru La Perla &#8211; Filtre, 100 gr”",
+        "url": "https://cleancup.coffee/urun/peru-la-perla/?attribute_pa_kavurma=filtre&#038;attribute_pa_grammar=100gr&#038;variation_id=95827&#038;add-to-cart=95826",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95827",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95826"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95827&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95817,
+      "name": "Honduras El Jardin Anaerobic",
+      "slug": "costa-rica-las-torres-anaerobic-1000-gr-filtre-12",
+      "parent": 95813,
+      "type": "variation",
+      "variation": "Kavurma: Filtre, Gramaj: 1000 gr",
+      "permalink": "https://cleancup.coffee/urun/honduras-el-jardin-anaerobic/?attribute_pa_kavurma=filtre&attribute_pa_grammar=1000gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "248200",
+        "regular_price": "248200",
+        "sale_price": "248200",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">2.482,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 94949,
+          "src": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "honduras-jardin-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Honduras El Jardin Anaerobic &#8211; Filtre, 1000 gr”",
+        "url": "https://cleancup.coffee/urun/honduras-el-jardin-anaerobic/?attribute_pa_kavurma=filtre&#038;attribute_pa_grammar=1000gr&#038;variation_id=95817&#038;add-to-cart=95813",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95817",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95813"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95817&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95816,
+      "name": "Honduras El Jardin Anaerobic",
+      "slug": "costa-rica-las-torres-anaerobic-500-gr-filtre-12",
+      "parent": 95813,
+      "type": "variation",
+      "variation": "Kavurma: Filtre, Gramaj: 500 gr",
+      "permalink": "https://cleancup.coffee/urun/honduras-el-jardin-anaerobic/?attribute_pa_kavurma=filtre&attribute_pa_grammar=500gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "146000",
+        "regular_price": "146000",
+        "sale_price": "146000",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">1.460,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 94949,
+          "src": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "honduras-jardin-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Honduras El Jardin Anaerobic &#8211; Filtre, 500 gr”",
+        "url": "https://cleancup.coffee/urun/honduras-el-jardin-anaerobic/?attribute_pa_kavurma=filtre&#038;attribute_pa_grammar=500gr&#038;variation_id=95816&#038;add-to-cart=95813",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95816",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95813"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95816&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95815,
+      "name": "Honduras El Jardin Anaerobic",
+      "slug": "costa-rica-las-torres-anaerobic-250-gr-filtre-12",
+      "parent": 95813,
+      "type": "variation",
+      "variation": "Kavurma: Filtre, Gramaj: 250 gr",
+      "permalink": "https://cleancup.coffee/urun/honduras-el-jardin-anaerobic/?attribute_pa_kavurma=filtre&attribute_pa_grammar=250gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "73000",
+        "regular_price": "73000",
+        "sale_price": "73000",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">730,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 94949,
+          "src": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "honduras-jardin-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Honduras El Jardin Anaerobic &#8211; Filtre, 250 gr”",
+        "url": "https://cleancup.coffee/urun/honduras-el-jardin-anaerobic/?attribute_pa_kavurma=filtre&#038;attribute_pa_grammar=250gr&#038;variation_id=95815&#038;add-to-cart=95813",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95815",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95813"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95815&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 95814,
+      "name": "Honduras El Jardin Anaerobic",
+      "slug": "costa-rica-las-torres-anaerobic-100-gr-filtre-12",
+      "parent": 95813,
+      "type": "variation",
+      "variation": "Kavurma: Filtre, Gramaj: 100 gr",
+      "permalink": "https://cleancup.coffee/urun/honduras-el-jardin-anaerobic/?attribute_pa_kavurma=filtre&attribute_pa_grammar=100gr",
+      "sku": "",
+      "short_description": "",
+      "description": "",
+      "on_sale": false,
+      "prices": {
+        "price": "29200",
+        "regular_price": "29200",
+        "sale_price": "29200",
+        "price_range": null,
+        "currency_code": "TRY",
+        "currency_symbol": "₺",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ".",
+        "currency_prefix": "",
+        "currency_suffix": " ₺"
+      },
+      "price_html": "<span class=\"woocommerce-Price-amount amount\">292,00&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8378;</span></span>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 94949,
+          "src": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg",
+          "thumbnail": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg",
+          "srcset": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg 1800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-700x700.jpg 700w",
+          "sizes": "(max-width: 1800px) 100vw, 1800px",
+          "thumbnail_srcset": "https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-430x430.jpg 430w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-300x300.jpg 300w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-800x800.jpg 800w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-150x150.jpg 150w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-768x768.jpg 768w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-1536x1536.jpg 1536w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site-700x700.jpg 700w, https://cleancup.coffee/wp-content/uploads/2025/09/honduras-jardin-site.jpg 1800w",
+          "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+          "name": "honduras-jardin-site",
+          "alt": ""
+        }
+      ],
+      "categories": [],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "Yok",
+      "formatted_dimensions": "Yok",
+      "add_to_cart": {
+        "text": "Sepete Ekle",
+        "description": "Sepete ekle: “Honduras El Jardin Anaerobic &#8211; Filtre, 100 gr”",
+        "url": "https://cleancup.coffee/urun/honduras-el-jardin-anaerobic/?attribute_pa_kavurma=filtre&#038;attribute_pa_grammar=100gr&#038;variation_id=95814&#038;add-to-cart=95813",
+        "single_text": "Sepete Ekle",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {},
+      "_links": {
+        "self": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95814",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products/95813"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://cleancup.coffee/wp-json/wc/store/v1/products?related=95814&per_page=10"
+          }
+        ]
+      }
+    }
+  ]
+}
