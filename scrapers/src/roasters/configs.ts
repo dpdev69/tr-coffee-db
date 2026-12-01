@@ -249,7 +249,9 @@ export const lotCoffee: RoasterConfig = {
 
 export const sezy: RoasterConfig = {
   slug: 'sezy',
-  // Retested 2026-12-02: WooCommerce Store API responds HTTP 200; kept on relay for GitHub Actions.
+  // Retested 2026-12-02 (run 46757772985): answers HTTP 200 from a residential IP, but Cloudflare Managed Bot Fight Mode
+  // on sezycoffee.com still returns HTTP 403 to the Cloudflare relay Worker; off until the roaster allowlists the crawler.
+  active: false,
   runsFrom: 'relay',
   name: 'Sezy Coffee',
   websiteUrl: 'https://sezycoffee.com',
@@ -583,7 +585,9 @@ export const kafeinKultur: RoasterConfig = {
 
 export const coffeerem: RoasterConfig = {
   slug: 'coffeerem',
-  // Retested 2026-12-02: WooCommerce Store API category 15 ("Kahveler", 48 items; skips 178 archived items in kahve-arsivi) responds HTTP 200.
+  // Retested 2026-12-02 (run 46757772985): answers HTTP 200 on category 15 ("Kahveler", 48 items) from a residential IP,
+  // but Cloudflare Managed Bot Fight Mode on coffeerem.com still returns HTTP 403 to the Cloudflare relay Worker; off until allowlisted.
+  active: false,
   runsFrom: 'relay',
   name: 'Coffeerem Roastery',
   websiteUrl: 'https://coffeerem.com',
