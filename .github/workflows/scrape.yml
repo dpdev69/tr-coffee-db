@@ -55,6 +55,8 @@ jobs:
         id: refresh
         env:
           ROASTERS: ${{ inputs.roasters }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          REFRESH_DECISIONS: ${{ vars.REFRESH_DECISIONS || '' }}
         shell: bash
         run: |
           read -ra slugs <<< "$ROASTERS"
