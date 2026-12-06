@@ -8,6 +8,14 @@ import type { CatalogDatabase } from '../shared/v2/database';
 import { isQualifiedSource } from '../shared/v2/qualified-sources';
 import { ALL_ROASTER_CONFIGS } from '../scrapers/src/roasters/configs';
 import { crawlRoaster, PARSER_VERSION, type CrawlOptions } from '../scrapers/src/v2/crawl';
+import {
+  DECISIONS_FEATURE,
+  enrichProductsWithDecisions,
+  parseCachedTriage,
+  readDecisionsThresholdsFromEnv,
+  type DecisionsTriage,
+  type EnrichOptions,
+} from '../scrapers/src/v2/decisions';
 import { collectRoasterProductHosts } from '../scrapers/src/url-policy';
 import { D1RestDatabase } from './v2-d1-rest';
 import { invalidateDerived } from '../shared/v2/read-cache';
@@ -25,7 +33,49 @@ export async function attentionNeeded(db: CatalogDatabase, results: Record<strin
   const succeeded = results.filter(result => result.status === 'success' || result.status === 'already_completed').length;
   return [...(stale.length ? [`No successful crawl for 3 days: ${stale.join(', ')}`] : []), ...(succeeded < results.length * 0.8 ? [`Only ${succeeded}/${results.length} sources succeeded in this run`] : [])];
 }
-export async function refreshCatalog(db: CatalogDatabase, options: { slugs?: string[]; scheduledAt: string; source?: CrawlOptions; relay?: typeof fetch; now?: () => string; report?: (result: Record<string, unknown>) => Promise<void> }) {
+export interface RefreshDecisionsOptions extends Omit<EnrichOptions, 'roasterName' | 'cacheByKey'> {
+  enabled: boolean;
+}
+
+async function loadDecisionsCache(db: CatalogDatabase, roasterId: string): Promise<Map<string, DecisionsTriage>> {
+  const rows = (
+    await db
+      .prepare(
+        `SELECT c.source_product_id, c.canonical_url, f.value_json
+         FROM coffees c
+         JOIN coffee_feature_values f ON f.coffee_id = c.id
+         WHERE c.roaster_id = ? AND f.feature = ? AND f.source_type = 'RULE_INFERRED'`,
+      )
+      .bind(roasterId, DECISIONS_FEATURE)
+      .all<{ source_product_id: string | null; canonical_url: string; value_json: string }>()
+  ).results;
+  const cache = new Map<string, DecisionsTriage>();
+  for (const row of rows) {
+    try {
+      const parsed = parseCachedTriage(JSON.parse(row.value_json));
+      if (!parsed) continue;
+      if (row.source_product_id) cache.set(`source:${row.source_product_id}`, parsed);
+      cache.set(`url:${row.canonical_url}`, parsed);
+      cache.set(`hash:${parsed.h}`, parsed);
+    } catch {
+      /* Ignore malformed cached feature rows; product will be re-evaluated. */
+    }
+  }
+  return cache;
+}
+
+export async function refreshCatalog(
+  db: CatalogDatabase,
+  options: {
+    slugs?: string[];
+    scheduledAt: string;
+    source?: CrawlOptions;
+    relay?: typeof fetch;
+    decisions?: RefreshDecisionsOptions;
+    now?: () => string;
+    report?: (result: Record<string, unknown>) => Promise<void>;
+  },
+) {
   const now = options.now ?? (() => new Date().toISOString());
   await expireCrawls(db, now());
   const active = (await db.prepare('SELECT id,slug FROM roasters WHERE active=1 ORDER BY slug').all<{id:string;slug:string}>()).results;
@@ -47,6 +97,7 @@ export async function refreshCatalog(db: CatalogDatabase, options: { slugs?: str
       const id = await stableId('run',jobKey,startedAt);
       await beginCrawl(db,{id,jobKey,roasterId:roaster.id,startedAt,mode,parserVersion:PARSER_VERSION});
       let status = 'failed', products = 0, offers = 0, restored = 0, diagnostics: unknown[] = [];
+      let decisionsSummary: Record<string, number> | undefined;
       try {
         // Shops that refuse this network are fetched through our relay Worker when one is configured.
         const crawl = await crawlRoaster(config,config.runsFrom==='relay'&&options.relay?{...options.source,fetch:options.relay}:options.source);
@@ -56,7 +107,26 @@ export async function refreshCatalog(db: CatalogDatabase, options: { slugs?: str
         }
         status = crawl.complete ? 'success' : crawl.products.length ? 'partial' : 'failed';
         diagnostics = crawl.diagnostics;
-        const result = await ingestCrawl(db,{id,jobKey,roasterId:roaster.id,startedAt,completedAt:now(),mode,parserVersion:PARSER_VERSION,status:status as 'success'|'partial'|'failed',products:crawl.products,diagnostics:crawl.diagnostics});
+        let crawlProducts = crawl.products;
+        if (options.decisions?.enabled && crawlProducts.length > 0) {
+          const cacheByKey = await loadDecisionsCache(db, roaster.id);
+          const enriched = await enrichProductsWithDecisions(crawlProducts, {
+            ...options.decisions,
+            roasterName: config.name,
+            cacheByKey,
+          });
+          crawlProducts = enriched.products;
+          decisionsSummary = {
+            evaluated: enriched.stats.evaluated,
+            cached: enriched.stats.cached,
+            hidden: enriched.stats.hidden,
+            enriched: enriched.stats.enriched,
+            failed: enriched.stats.failed,
+            blocked: enriched.stats.blocked,
+            inputTokens: enriched.stats.inputTokens,
+          };
+        }
+        const result = await ingestCrawl(db,{id,jobKey,roasterId:roaster.id,startedAt,completedAt:now(),mode,parserVersion:PARSER_VERSION,status:status as 'success'|'partial'|'failed',products:crawlProducts,diagnostics:crawl.diagnostics});
         products = result.coffees; offers = result.offers; restored = result.restored;
       } catch(error) {
         // A response can be lost after a successful atomic commit. Read before marking failure.
@@ -68,7 +138,7 @@ export async function refreshCatalog(db: CatalogDatabase, options: { slugs?: str
           if (committed?.status==='running') await ingestCrawl(db,{id,jobKey,roasterId:roaster.id,startedAt,completedAt:now(),mode,parserVersion:PARSER_VERSION,status:'failed',products:[],diagnostics:[{stage:'reconcile',code:'ingestion_failed',message}]});
         }
       }
-      const result={slug:roaster.slug,status,mode,products,offers,restored,diagnostics,elapsedMs:Math.round(performance.now()-started)};results.push(result);await options.report?.(result);
+      const result={slug:roaster.slug,status,mode,products,offers,restored,diagnostics,...(decisionsSummary?{decisions:decisionsSummary}:{}),elapsedMs:Math.round(performance.now()-started)};results.push(result);await options.report?.(result);
     }
   }));
   // Finish all in-flight work before the caller writes the final report.
@@ -98,8 +168,27 @@ export function refreshSummaryMarkdown(input: { results: Record<string, unknown>
   const counts = sourceCounts(input.results), f = input.freshness;
   const freshness = !f ? '' : 'error' in f ? `**Catalog freshness:** not counted (${f.error}).\n\n`
     : `**Catalog freshness** after this run: ${f.listed} coffees listed: **${f.fresh} fresh** (confirmed today), **${f.stale} stale** (listed from an earlier crawl; dropped after 7 days unconfirmed), **${counts.restored} restored** (confirmed again after dropping out).${f.rowsRead === null ? '' : ` Counted with one query, ${f.rowsRead} rows read.`}\n\n`;
+  const decTotals = input.results.reduce(
+    (acc, row) => {
+      const d = row.decisions as Record<string, number> | undefined;
+      if (!d) return acc;
+      acc.seen = true;
+      acc.evaluated += d.evaluated ?? 0;
+      acc.cached += d.cached ?? 0;
+      acc.hidden += d.hidden ?? 0;
+      acc.enriched += d.enriched ?? 0;
+      acc.failed += d.failed ?? 0;
+      acc.inputTokens += d.inputTokens ?? 0;
+      return acc;
+    },
+    { seen: false, evaluated: 0, cached: 0, hidden: 0, enriched: 0, failed: 0, inputTokens: 0 },
+  );
+  const decisionsLine = decTotals.seen
+    ? `**Decisions API:** ${decTotals.evaluated} evaluated, ${decTotals.cached} cached, ${decTotals.hidden} hidden, ${decTotals.enriched} enriched, ${decTotals.failed} failed (${decTotals.inputTokens} input tokens).\n\n`
+    : '';
   return `## Catalog data\n\n${input.failure ? `**Refresh stopped:** ${input.failure}\n\n` : ''}`
     + `**Sources:** ${counts.attempted} attempted, ${counts.succeeded} succeeded, ${counts.partial} partial, ${counts.failed} failed. D1 rows read ${input.rowsRead}; written ${input.rowsWritten}.\n\n`
+    + decisionsLine
     + freshness
     + `| Source | Status | Products | Offers | Restored |\n|---|---|---:|---:|---:|\n${input.results.map(r => `| ${r.slug} | ${r.status} | ${r.products ?? 0} | ${r.offers ?? 0} | ${r.restored ?? 0} |`).join('\n')}\n`;
 }
@@ -113,7 +202,17 @@ async function main() {
     // Idempotent index installation also repairs deployments awaiting the quota reset.
     await db.batch([db.prepare(await readFile(new URL('../migrations/d1/0004_alias_lookup.sql',import.meta.url),'utf8')),db.prepare("INSERT OR IGNORE INTO d1_migrations(name) VALUES ('0004_alias_lookup.sql')")]);
     await syncRoasters(db);
-    results=await refreshCatalog(db,{scheduledAt,slugs:process.argv.slice(2),relay:process.env.CRAWL_RELAY_URL&&process.env.CRAWL_RELAY_TOKEN?relayFetch(process.env.CRAWL_RELAY_URL,process.env.CRAWL_RELAY_TOKEN):undefined,report:async result=>{results.push(result);console.log(JSON.stringify(result));await appendFile(resolve(directory,'results.jsonl'),JSON.stringify(result)+'\n');}});
+    const decisionsOn = process.env.REFRESH_DECISIONS === '1' && Boolean(process.env.GEMINI_API_KEY);
+    const decisions: RefreshDecisionsOptions | undefined = decisionsOn
+      ? {
+          enabled: true,
+          apiKey: process.env.GEMINI_API_KEY,
+          thresholds: readDecisionsThresholdsFromEnv(),
+          concurrency: Number(process.env.DECISIONS_CONCURRENCY) || 4,
+          tpmLimit: Number(process.env.DECISIONS_TPM) || 0,
+        }
+      : undefined;
+    results=await refreshCatalog(db,{scheduledAt,slugs:process.argv.slice(2),decisions,relay:process.env.CRAWL_RELAY_URL&&process.env.CRAWL_RELAY_TOKEN?relayFetch(process.env.CRAWL_RELAY_URL,process.env.CRAWL_RELAY_TOKEN):undefined,report:async result=>{results.push(result);console.log(JSON.stringify(result));await appendFile(resolve(directory,'results.jsonl'),JSON.stringify(result)+'\n');}});
   } catch(error) { failure=safeDiagnostic(error instanceof Error?error.message:String(error));console.error(failure);process.exitCode=1; }
   // Also run alone (workflow_dispatch for a few roasters): shared results are recomputed from the new data. Corrections invalidate again.
   await db.batch(invalidateDerived(db)).catch(error=>console.error(safeDiagnostic(error instanceof Error?error.message:String(error))));
